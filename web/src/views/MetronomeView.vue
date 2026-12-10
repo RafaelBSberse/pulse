@@ -13,13 +13,17 @@ metro.loadPrefs()
 </script>
 
 <template>
-  <h1>{{ t('metro.title') }}</h1>
-  <div class="stack">
-    <MetronomePanel />
-    <ProgressionBox v-if="data.pack" />
-    <details v-if="data.pack">
-      <summary>{{ t('metro.rules') }}</summary>
-      <ul class="tight"><li v-for="(r, i) in data.pack.metronome.rules" :key="i">{{ loc(r, data.lang) }}</li></ul>
-    </details>
+  <div class="page" :class="{ wide: data.pack }">
+    <header class="page-head"><h1>{{ t('metro.title') }}</h1></header>
+    <div class="cols even">
+      <MetronomePanel />
+      <div v-if="data.pack" class="stack">
+        <ProgressionBox />
+        <details>
+          <summary>{{ t('metro.rules') }}</summary>
+          <ul class="tight"><li v-for="(r, i) in data.pack.metronome.rules" :key="i">{{ loc(r, data.lang) }}</li></ul>
+        </details>
+      </div>
+    </div>
   </div>
 </template>

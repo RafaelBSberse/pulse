@@ -19,6 +19,8 @@ const session = useSession()
 const route = useRoute()
 let clock: ReturnType<typeof setInterval> | undefined
 
+// pages reached through "More" keep that tab lit on small screens
+const inMore = computed(() => ['review', 'history', 'library', 'settings'].includes(String(route.name)))
 const showSessionBar = computed(() => session.active && route.name !== 'session')
 const sessionClock = computed(() => {
   const s = session.left
@@ -65,7 +67,9 @@ watch(() => data.lang, (l) => setLocale(l), { immediate: true })
 </script>
 
 <template>
-  <div v-if="!auth.ready" class="main center muted" style="padding-top: 30vh">…</div>
+  <main v-if="!auth.ready" class="main">
+    <div class="loading" role="status" aria-busy="true"><span class="sr-only">…</span><i /><i /><i /></div>
+  </main>
   <AuthView v-else-if="!auth.setup || !auth.authenticated" />
   <div v-else class="shell" :class="{ 'has-session': showSessionBar }">
     <nav class="nav" :aria-label="t('nav.label')">
@@ -78,18 +82,18 @@ watch(() => data.lang, (l) => setLocale(l), { immediate: true })
       <RouterLink class="wide" to="/history"><Icon name="history" />{{ t('nav.history') }}</RouterLink>
       <RouterLink class="wide" to="/library"><Icon name="library" />{{ t('nav.library') }}</RouterLink>
       <RouterLink class="wide" to="/settings"><Icon name="settings" />{{ t('nav.settings') }}</RouterLink>
-      <RouterLink class="narrow" to="/more"><Icon name="more" />{{ t('nav.more') }}</RouterLink>
+      <RouterLink class="narrow" :class="{ 'router-link-active': inMore }" to="/more"><Icon name="more" />{{ t('nav.more') }}</RouterLink>
     </nav>
     <main class="main">
-      <div v-if="data.offline" class="banner" style="margin-bottom: 1rem">
+      <div v-if="data.offline" class="page banner" role="status" style="margin-bottom: var(--s-4)">
         {{ t('app.offline') }}<span v-if="data.pending"> {{ t('app.pending', { n: data.pending }) }}</span>
       </div>
-      <div v-if="!data.loaded" class="center muted" style="padding-top: 20vh">…</div>
+      <div v-if="!data.loaded" class="loading" role="status" aria-busy="true"><span class="sr-only">…</span><i /><i /><i /></div>
       <RouterView v-else />
     </main>
     <RouterLink v-if="showSessionBar" to="/session" class="session-bar">
       <span>{{ t('app.sessionRunning') }}</span>
-      <span style="font-variant-numeric: tabular-nums">{{ sessionClock }}</span>
+      <span class="num">{{ sessionClock }}</span>
     </RouterLink>
   </div>
 </template>

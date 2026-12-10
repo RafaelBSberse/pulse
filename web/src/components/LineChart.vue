@@ -12,17 +12,17 @@ const path = computed(() => props.points.map((p, i) => `${i ? 'L' : 'M'}${xs.val
 </script>
 
 <template>
-  <svg :viewBox="`0 0 ${W} ${H}`" role="img" :aria-label="label" style="width: 100%; max-width: 480px; height: auto; display: block; margin: 0 auto">
+  <svg :viewBox="`0 0 ${W + 40} ${H}`" role="img" :aria-label="label" style="width: 100%; max-width: 520px; height: auto; display: block; margin: 0 auto">
     <line :x1="PAD" :x2="W - PAD" :y1="yOf(0)" :y2="yOf(0)" stroke="var(--line)" />
     <g v-for="l in lines" :key="l.label">
-      <line :x1="PAD" :x2="W - PAD" :y1="yOf(l.y)" :y2="yOf(l.y)" stroke="var(--accent2)" stroke-dasharray="4 4" opacity="0.7" />
-      <text :x="W - PAD" :y="yOf(l.y) + (l.y === minLine ? 10 : -3)" text-anchor="end" font-size="9" fill="var(--accent2)">{{ l.label }} ({{ l.y }})</text>
+      <line :x1="PAD" :x2="W - PAD" :y1="yOf(l.y)" :y2="yOf(l.y)" stroke="var(--muted)" stroke-dasharray="3 4" opacity="0.6" />
+      <text :x="W + 38" :y="yOf(l.y) + (l.y === minLine ? 10 : -3)" text-anchor="end" font-size="10" fill="var(--muted)">{{ l.label }} ({{ l.y }})</text>
     </g>
-    <path v-if="points.length > 1" :d="path" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round" />
+    <path v-if="points.length > 1" :d="path" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" />
     <g v-for="(p, i) in points" :key="i">
       <circle :cx="xs[i]" :cy="yOf(p.y)" r="3.5" fill="var(--accent)" />
-      <text :x="xs[i]" :y="yOf(p.y) - 7" text-anchor="middle" font-size="9" fill="var(--fg)">{{ p.y }}</text>
-      <text :x="xs[i]" :y="H - 6" text-anchor="middle" font-size="8" fill="var(--muted)">{{ p.x }}</text>
+      <text :x="xs[i]" :y="yOf(p.y) - 7" text-anchor="middle" font-size="10" fill="var(--fg)">{{ p.y }}</text>
+      <text :x="xs[i]" :y="H - 6" text-anchor="middle" font-size="10" fill="var(--muted)">{{ p.x }}</text>
     </g>
   </svg>
 </template>

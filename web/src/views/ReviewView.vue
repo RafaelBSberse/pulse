@@ -73,87 +73,99 @@ function verdict(r: { kind: string; total: number }) {
 </script>
 
 <template>
-  <h1>{{ t('review.title') }}</h1>
+  <div class="page">
+    <header class="page-head"><h1>{{ t('review.title') }}</h1></header>
 
-  <div v-if="!showForm" class="stack">
-    <section class="card stack">
-      <p>{{ t('review.intro') }}</p>
-      <label class="field">
-        <span>{{ t('review.kind') }}</span>
-        <select v-model="kind">
-          <option value="weekly">{{ t('review.kinds.weekly') }}</option>
-          <option value="sim1">{{ t('review.kinds.sim1', { n: rv.thresholds.sim1 }) }}</option>
-          <option value="sim2">{{ t('review.kinds.sim2', { n: rv.thresholds.sim2 }) }}</option>
-        </select>
-      </label>
-      <button class="btn primary big" @click="open">{{ t('review.start') }}</button>
-    </section>
+    <div v-if="!showForm" class="stack">
+      <section class="card stack">
+        <p class="muted">{{ t('review.intro') }}</p>
+        <label class="field">
+          <span>{{ t('review.kind') }}</span>
+          <select v-model="kind">
+            <option value="weekly">{{ t('review.kinds.weekly') }}</option>
+            <option value="sim1">{{ t('review.kinds.sim1', { n: rv.thresholds.sim1 }) }}</option>
+            <option value="sim2">{{ t('review.kinds.sim2', { n: rv.thresholds.sim2 }) }}</option>
+          </select>
+        </label>
+        <button class="btn primary big block" @click="open">{{ t('review.start') }}</button>
+      </section>
 
-    <section v-if="chart.length" class="card">
-      <h2>{{ t('review.evolution') }}</h2>
-      <LineChart :points="chart" :max="rv.maxTotal" :label="t('review.evolution')" :lines="[{ y: rv.thresholds.sim1, label: 'sim 1' }, { y: rv.thresholds.sim2, label: 'sim 2' }]" />
-    </section>
+      <section v-if="chart.length" class="card">
+        <h2>{{ t('review.evolution') }}</h2>
+        <LineChart :points="chart" :max="rv.maxTotal" :label="t('review.evolution')" :lines="[{ y: rv.thresholds.sim1, label: 'sim 1' }, { y: rv.thresholds.sim2, label: 'sim 2' }]" />
+      </section>
 
-    <section v-if="history.length" class="card">
-      <h2>{{ t('review.history') }}</h2>
-      <table class="table small">
-        <tbody>
-          <tr v-for="r in [...history].reverse()" :key="r.id">
-            <td>{{ shortDate(r.date) }}<br /><span class="muted">{{ t('review.kindShort.' + r.kind) }}</span></td>
-            <td>
-              <strong>{{ r.total }}/{{ rv.maxTotal }}</strong>
-              <span v-if="verdict(r) !== null" class="pill" :class="verdict(r) ? 'good' : 'warn'"> {{ verdict(r) ? t('review.passed') : t('review.notYet') }}</span>
-              <br /><span class="muted">{{ (r.priorities ?? []).map(itemName).join(' · ') }}</span>
-            </td>
-            <td style="text-align: right"><button class="btn small ghost" :aria-label="t('common.delete')" @click="remove(r.id)">✕</button></td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
+      <section v-if="history.length" class="card">
+        <h2>{{ t('review.history') }}</h2>
+        <table class="table small">
+          <tbody>
+            <tr v-for="r in [...history].reverse()" :key="r.id">
+              <td class="when">{{ shortDate(r.date) }}<br /><span class="muted">{{ t('review.kindShort.' + r.kind) }}</span></td>
+              <td>
+                <strong class="num">{{ r.total }}/{{ rv.maxTotal }}</strong>
+                <span v-if="verdict(r) !== null" class="pill verdict" :class="verdict(r) ? 'good' : 'warn'">{{ verdict(r) ? t('review.passed') : t('review.notYet') }}</span>
+                <br /><span class="muted">{{ (r.priorities ?? []).map(itemName).join(' · ') }}</span>
+              </td>
+              <td class="end"><button class="btn icon ghost" :aria-label="t('common.delete')" @click="remove(r.id)">✕</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
 
-    <details>
-      <summary>{{ t('review.how') }}</summary>
-      <h3>{{ t('review.howRecord') }}</h3>
-      <ul class="tight"><li v-for="(x, i) in rv.how.record" :key="i">{{ loc(x, lang) }}</li></ul>
-      <h3>{{ t('review.howListen') }}</h3>
-      <ul class="tight"><li v-for="(x, i) in rv.how.listen" :key="i">{{ loc(x, lang) }}</li></ul>
-    </details>
-    <details>
-      <summary>{{ t('review.quarterly') }}</summary>
-      <ul class="tight"><li v-for="(x, i) in pack.quarterlyRitual" :key="i">{{ loc(x, lang) }}</li></ul>
-    </details>
-  </div>
-
-  <form v-else class="stack" @submit.prevent="save">
-    <p class="muted small">{{ loc(rv.scaleHint, lang) }}</p>
-    <section v-for="i in rv.items" :key="i.id" class="card">
-      <strong>{{ loc(i.name, lang) }}</strong>
-      <p class="muted small" style="margin: 0.2rem 0 0.6rem">{{ loc(i.observe, lang) }}</p>
-      <div class="seg" role="radiogroup" :aria-label="loc(i.name, lang)">
-        <button v-for="n in rv.scale.max - rv.scale.min + 1" :key="n" type="button" role="radio" :aria-checked="scores[i.id] === n + rv.scale.min - 1" :class="{ on: scores[i.id] === n + rv.scale.min - 1 }" @click="scores[i.id] = n + rv.scale.min - 1">{{ n + rv.scale.min - 1 }}</button>
+      <div class="group">
+        <details>
+          <summary>{{ t('review.how') }}</summary>
+          <h2 class="item-title">{{ t('review.howRecord') }}</h2>
+          <ul class="tight"><li v-for="(x, i) in rv.how.record" :key="i">{{ loc(x, lang) }}</li></ul>
+          <h2 class="item-title">{{ t('review.howListen') }}</h2>
+          <ul class="tight"><li v-for="(x, i) in rv.how.listen" :key="i">{{ loc(x, lang) }}</li></ul>
+        </details>
+        <details>
+          <summary>{{ t('review.quarterly') }}</summary>
+          <ul class="tight"><li v-for="(x, i) in pack.quarterlyRitual" :key="i">{{ loc(x, lang) }}</li></ul>
+        </details>
       </div>
-    </section>
-    <section class="card">
-      <div class="row between"><strong>{{ t('review.total') }}</strong><strong>{{ total }} / {{ rv.maxTotal }}</strong></div>
-    </section>
-    <section class="card stack">
-      <h2>{{ t('review.priorities') }}</h2>
-      <p class="muted small">{{ loc(rv.priorities, lang) }}</p>
-      <label v-for="i in rv.items" :key="i.id" class="check">
-        <input type="checkbox" :checked="picked.includes(i.id)" :disabled="!picked.includes(i.id) && picked.length >= 2" @change="pick(i.id)" />
-        {{ loc(i.name, lang) }}<span v-if="lowest.includes(i.id) && complete" class="pill warn">{{ t('review.lowest') }}</span>
-      </label>
-    </section>
-    <label class="card field">
-      <span>{{ t('session.voice') }}: <strong>{{ voice ?? '–' }}</strong> / 10</span>
-      <input type="range" min="0" max="10" :value="voice ?? 5" @input="voice = +($event.target as HTMLInputElement).value" />
-    </label>
-    <label class="card field"><span>{{ t('session.notes') }}</span><textarea v-model="notes" maxlength="4000" /></label>
-    <p v-if="error" class="err">{{ error }}</p>
-    <div class="row">
-      <button class="btn primary big grow" :disabled="!complete">{{ t('common.save') }}</button>
-      <button type="button" class="btn" @click="showForm = false">{{ t('common.cancel') }}</button>
     </div>
-    <p v-if="!complete" class="muted small">{{ t('review.fillAll') }}</p>
-  </form>
+
+    <form v-else class="stack" @submit.prevent="save">
+      <p class="muted small">{{ loc(rv.scaleHint, lang) }}</p>
+      <div class="group">
+        <section v-for="i in rv.items" :key="i.id" class="card">
+          <h2 class="item-title">{{ loc(i.name, lang) }}</h2>
+          <p class="muted small observe">{{ loc(i.observe, lang) }}</p>
+          <div class="seg fill" role="radiogroup" :aria-label="loc(i.name, lang)">
+            <button v-for="n in rv.scale.max - rv.scale.min + 1" :key="n" type="button" role="radio" :aria-checked="scores[i.id] === n + rv.scale.min - 1" :class="{ on: scores[i.id] === n + rv.scale.min - 1 }" @click="scores[i.id] = n + rv.scale.min - 1">{{ n + rv.scale.min - 1 }}</button>
+          </div>
+        </section>
+      </div>
+      <section class="card">
+        <dl class="facts num"><div><dt>{{ t('review.total') }}</dt><dd>{{ total }} / {{ rv.maxTotal }}</dd></div></dl>
+      </section>
+      <section class="card">
+        <h2>{{ t('review.priorities') }}</h2>
+        <p class="muted small">{{ loc(rv.priorities, lang) }}</p>
+        <label v-for="i in rv.items" :key="i.id" class="check">
+          <input type="checkbox" :checked="picked.includes(i.id)" :disabled="!picked.includes(i.id) && picked.length >= 2" @change="pick(i.id)" />
+          <span>{{ loc(i.name, lang) }}</span><span v-if="lowest.includes(i.id) && complete" class="pill warn">{{ t('review.lowest') }}</span>
+        </label>
+      </section>
+      <label class="card field">
+        <span>{{ t('session.voice') }}: <strong>{{ voice ?? '–' }}</strong> / 10</span>
+        <input type="range" min="0" max="10" :value="voice ?? 5" @input="voice = +($event.target as HTMLInputElement).value" />
+      </label>
+      <label class="card field"><span>{{ t('session.notes') }}</span><textarea v-model="notes" maxlength="4000" /></label>
+      <p v-if="error" class="err" role="alert">{{ error }}</p>
+      <div class="row">
+        <button class="btn primary big grow" :disabled="!complete">{{ t('common.save') }}</button>
+        <button type="button" class="btn big" @click="showForm = false">{{ t('common.cancel') }}</button>
+      </div>
+      <p v-if="!complete" class="muted small">{{ t('review.fillAll') }}</p>
+    </form>
+  </div>
 </template>
+
+<style scoped>
+.verdict { margin-left: var(--s-2); }
+.item-title { font-size: var(--t-h3); }
+.observe { margin-bottom: var(--s-3); }
+</style>
