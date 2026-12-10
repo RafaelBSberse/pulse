@@ -69,7 +69,7 @@ const outcomeText = computed(() => (metro.lastOutcome ? t('prog.outcome.' + metr
         <span class="pill good" v-if="p.best">{{ t('prog.best', { n: p.best }) }}</span>
       </div>
       <div class="bar" role="progressbar" :aria-valuenow="p.bpm" :aria-valuemax="p.target"><i :style="{ width: Math.min(100, (p.bpm / p.target) * 100) + '%' }" /></div>
-      <div class="row between small muted">
+      <div class="row between small muted num">
         <span>{{ t('prog.clean', { n: p.clean, of: rules.cleanToAdvance }) }}</span>
         <span>{{ t('prog.errors', { n: p.errors, of: rules.errorsToDrop }) }}</span>
         <span>{{ t('prog.reps', { n: p.reps }) }}</span>
@@ -78,7 +78,7 @@ const outcomeText = computed(() => (metro.lastOutcome ? t('prog.outcome.' + metr
         <button class="btn big good grow" @click="metro.registerRep(true, rules)">{{ t('prog.cleanBtn') }}</button>
         <button class="btn big bad grow" @click="metro.registerRep(false, rules)">{{ t('prog.errorBtn') }}</button>
       </div>
-      <p v-if="outcomeText" class="banner" role="status">{{ outcomeText }}</p>
+      <p v-if="outcomeText" class="banner info" role="status">{{ outcomeText }}</p>
       <button class="btn block" @click="finish">{{ t('prog.finish') }}</button>
     </template>
   </section>
