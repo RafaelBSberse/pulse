@@ -1,0 +1,17 @@
+# Pulso on your own server. Put a reverse proxy with HTTPS in front of it
+# (see README): Web Push and the PWA install both require HTTPS.
+services:
+  pulso:
+    build: .
+    image: pulso:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:8080" # only the local reverse proxy reaches it
+    environment:
+      PULSO_TRUST_PROXY: "1" # trust X-Forwarded-Proto/For from the reverse proxy
+      PULSO_VAPID_SUBJECT: "mailto:you@example.com" # contact address sent to push services
+    volumes:
+      - pulso-data:/data
+
+volumes:
+  pulso-data:

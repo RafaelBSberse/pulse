@@ -1,0 +1,2950 @@
+{
+ "schema": 1,
+ "id": "rhythm-guitar-voice",
+ "version": "1.0.0",
+ "locales": [
+  "pt-BR",
+  "en"
+ ],
+ "title": {
+  "pt-BR": "Treino contínuo de guitarra base e voz",
+  "en": "Lifelong rhythm guitar and voice training"
+ },
+ "pillars": [
+  {
+   "id": "tempo",
+   "name": {
+    "pt-BR": "Tempo e groove",
+    "en": "Tempo and groove"
+   },
+   "trains": {
+    "pt-BR": "Metrônomo, subdivisões, encaixe com bateria e baixo, mudanças de andamento",
+    "en": "Metronome, subdivisions, locking in with drums and bass, tempo changes"
+   },
+   "why": {
+    "pt-BR": "É a função da guitarra base: segurar o tempo da banda",
+    "en": "It is the job of a rhythm guitarist: holding the band's time"
+   }
+  },
+  {
+   "id": "right",
+   "name": {
+    "pt-BR": "Mão direita",
+    "en": "Right hand"
+   },
+   "trains": {
+    "pt-BR": "Downpicking, palhetada alternada, batida (strumming), arpejos, abafos, dinâmica",
+    "en": "Downpicking, alternate picking, strumming, arpeggios, muting, dynamics"
+   },
+   "why": {
+    "pt-BR": "Define o som e a energia de cada música",
+    "en": "It defines the sound and the energy of every song"
+   }
+  },
+  {
+   "id": "left",
+   "name": {
+    "pt-BR": "Mão esquerda e acordes",
+    "en": "Left hand and chords"
+   },
+   "trains": {
+    "pt-BR": "Power chords, acordes abertos, pestanas, acordes com 7ª, sus e add9, trocas, ligados",
+    "en": "Power chords, open chords, barre chords, 7th, sus and add9 chords, changes, slurs"
+   },
+   "why": {
+    "pt-BR": "O set vai do hardcore ao pop-rock e pede vários tipos de acorde",
+    "en": "The set runs from hardcore to pop-rock and needs many chord types"
+   }
+  },
+  {
+   "id": "ear",
+   "name": {
+    "pt-BR": "Ouvido e teoria prática",
+    "en": "Ear and practical theory"
+   },
+   "trains": {
+    "pt-BR": "Afinar de ouvido, intervalos, campo harmônico, capo e transposição, tirar música de ouvido",
+    "en": "Tuning by ear, intervals, harmonized scale, capo and transposition, learning songs by ear"
+   },
+   "why": {
+    "pt-BR": "Aprende repertório mais rápido e acha o tom certo para a sua voz",
+    "en": "You learn repertoire faster and find the right key for your voice"
+   }
+  },
+  {
+   "id": "voice",
+   "name": {
+    "pt-BR": "Voz",
+    "en": "Voice"
+   },
+   "trains": {
+    "pt-BR": "Respiração e apoio, afinação, extensão, dicção, voz cantada e gritada, dinâmica, backing vocal",
+    "en": "Breathing and support, pitch, range, diction, sung and screamed voice, dynamics, backing vocals"
+   },
+   "why": {
+    "pt-BR": "A voz é metade da sua função na banda",
+    "en": "The voice is half of your job in the band"
+   }
+  },
+  {
+   "id": "stage",
+   "name": {
+    "pt-BR": "Coordenação e palco",
+    "en": "Coordination and stage"
+   },
+   "trains": {
+    "pt-BR": "Voz com guitarra, dissociação, resistência, timbres e pedais, simulação de show",
+    "en": "Singing with guitar, dissociation, endurance, tones and pedals, show simulation"
+   },
+   "why": {
+    "pt-BR": "Junta tudo no palco",
+    "en": "It puts everything together on stage"
+   }
+  }
+ ],
+ "cycles": [
+  {
+   "id": 1,
+   "weeks": [
+    1,
+    4
+   ],
+   "theme": {
+    "pt-BR": "Tempo, acordes limpos e fôlego",
+    "en": "Tempo, clean chords and stamina"
+   },
+   "milestone": {
+    "pt-BR": "4 acordes abertos trocados a cada compasso a 100 BPM sem ruído; batida estável por 3 min a 100 BPM; 1 música cantada com guitarra a 80% do andamento",
+    "en": "4 open chords changed every bar at 100 BPM with no noise; steady strumming for 3 min at 100 BPM; 1 song sung with guitar at 80% of the tempo"
+   }
+  },
+  {
+   "id": 2,
+   "weeks": [
+    5,
+    8
+   ],
+   "theme": {
+    "pt-BR": "Variedade, coordenação e encaixe",
+    "en": "Variety, coordination and locking in"
+   },
+   "milestone": {
+    "pt-BR": "Arpejo limpo a 80 BPM; virada de andamento limpa; 3 músicas completas, voz e guitarra, a 100% com bateria de apoio",
+    "en": "Clean arpeggio at 80 BPM; clean tempo shift; 3 full songs, voice and guitar, at 100% with backing drums"
+   }
+  },
+  {
+   "id": 3,
+   "weeks": [
+    9,
+    12
+   ],
+   "theme": {
+    "pt-BR": "Resistência e show",
+    "en": "Endurance and the show"
+   },
+   "milestone": {
+    "pt-BR": "Set completo sem parar, com 36 de 45 pontos no checklist",
+    "en": "Full set without stopping, scoring 36 of 45 on the checklist"
+   }
+  }
+ ],
+ "planNote": {
+  "pt-BR": "Os números seguem uma suposição de andamento e serão recalibrados quando você medir o BPM de cada música na versão da banda. A semana tem 5 dias de sessão com uma rotação de foco (segunda a sexta), sábado de ensaio e revisão e domingo de descanso. Depois da Semana 12 o treino continua em ciclos temáticos, descritos na seção \"Depois das 12 semanas\"."
+ },
+ "metronome": {
+  "startPercent": 70,
+  "stepBpm": 5,
+  "cleanToAdvance": 3,
+  "errorsToDrop": 2,
+  "dropBpm": 10,
+  "cleanupMinutes": 5,
+  "clickOnOneFromCycle": 2,
+  "rules": [
+   {
+    "pt-BR": "Comece cada exercício em cerca de 70% do BPM da meta da semana.",
+    "en": "Start every exercise at about 70% of the week's target BPM."
+   },
+   {
+    "pt-BR": "Suba 5 BPM quando fizer 3 repetições limpas seguidas. \"Limpa\" quer dizer: ritmo certo, volume das notas uniforme e nenhum ruído de corda sobrando.",
+    "en": "Go up 5 BPM after 3 clean repetitions in a row. \"Clean\" means: right rhythm, even note volume and no stray string noise."
+   },
+   {
+    "pt-BR": "Se errar 2 vezes seguidas, desça 10 BPM e reconstrua. Velocidade que só existe uma vez não conta.",
+    "en": "If you miss twice in a row, go down 10 BPM and rebuild. Speed that only happens once does not count."
+   },
+   {
+    "pt-BR": "Em cada técnica, comece a sessão com 5 minutos de limpeza (5 a 10 BPM abaixo do seu teto, ouvindo cada nota) e só depois empurre o BPM.",
+    "en": "For each technique, start with 5 minutes of cleanup (5 to 10 BPM below your ceiling, listening to every note) and only then push the BPM."
+   },
+   {
+    "pt-BR": "A partir do Ciclo 2, configure o metrônomo para clicar só no tempo 1 (ou nos tempos 2 e 4). Quem toca no \"buraco\" do clique desenvolve o relógio interno que o baterista espera da guitarra base.",
+    "en": "From Cycle 2, set the metronome to click only on beat 1 (or on beats 2 and 4). Playing in the \"hole\" of the click builds the internal clock your drummer expects from the rhythm guitar."
+   }
+  ]
+ },
+ "timbres": [
+  {
+   "id": "lupa",
+   "name": {
+    "pt-BR": "Lupa"
+   },
+   "how": {
+    "pt-BR": "Som limpo ou crunch bem leve, sem pedais de ganho"
+   },
+   "use": {
+    "pt-BR": "Mostra cada erro de palm mute, ruído de corda e desvio de tempo"
+   },
+   "share": {
+    "pt-BR": "70% / 50% / 30%"
+   }
+  },
+  {
+   "id": "banda",
+   "name": {
+    "pt-BR": "Banda"
+   },
+   "how": {
+    "pt-BR": "O timbre do ensaio, com seus pedais"
+   },
+   "use": {
+    "pt-BR": "Treina o som real e a sensação de pegada com distorção"
+   },
+   "share": {
+    "pt-BR": "30% / 50% / 70% (100% nas simulações de show)"
+   }
+  }
+ ],
+ "care": {
+  "rules": [
+   {
+    "pt-BR": "Aquecimento sempre. Nunca vá direto para o grito a frio; o bloco de aquecimento da sessão cobre isso.",
+    "en": "Always warm up. Never go straight into screaming cold; the session warm-up block covers this."
+   },
+   {
+    "pt-BR": "Hidratação. Água ao longo do dia, não só durante o estudo. Evite álcool e cigarro nos dias de treino pesado e durma bem.",
+    "en": "Hydration. Water throughout the day, not just while practicing. Avoid alcohol and cigarettes on heavy training days and sleep well."
+   },
+   {
+    "pt-BR": "Volume de estudo. Estude a voz em cerca de 60% do volume de show. Volume cheio só nos ensaios com a banda e nas simulações.",
+    "en": "Practice volume. Practice voice at about 60% of show volume. Full volume only in band rehearsals and simulations."
+   },
+   {
+    "pt-BR": "Descanso. Um dia por semana sem cantar (domingo). Depois do ensaio e das simulações, 24 horas de uso leve da voz.",
+    "en": "Rest. One day a week without singing (Sunday). After rehearsal and simulations, 24 hours of light voice use."
+   },
+   {
+    "pt-BR": "Sem pigarro. Pigarrear machuca as pregas vocais; engula água ou tussa de leve.",
+    "en": "No throat clearing. It hurts the vocal folds; swallow water or cough gently."
+   },
+   {
+    "pt-BR": "Ouça-se no ensaio. Quem não se escuta tende a forçar. Aponte o amp para você, use um retorno e proteja os ouvidos com tampão para músicos.",
+    "en": "Hear yourself in rehearsal. If you cannot hear yourself you tend to force. Aim the amp at you, use a monitor and protect your ears with musician earplugs."
+   }
+  ],
+  "alerts": [
+   {
+    "pt-BR": "Pare na hora se: sentir dor ou queimação na garganta, a voz falhar ou sumir no meio da frase, ou a rouquidão piorar durante a sessão.",
+    "en": "Stop right away if you feel pain or burning in the throat, the voice breaks or disappears mid-phrase, or hoarseness gets worse during the session."
+   },
+   {
+    "pt-BR": "Procure um otorrinolaringologista ou fonoaudiólogo se: a rouquidão durar mais de 2 semanas, houver dor ao falar, perda de notas agudas que não volta, falhas de voz repetidas ou qualquer sangue na saliva depois de cantar.",
+    "en": "See an ENT doctor or speech therapist if hoarseness lasts more than 2 weeks, speaking hurts, you permanently lose high notes, your voice breaks repeatedly, or there is any blood in your saliva after singing."
+   },
+   {
+    "pt-BR": "Se você canta gritado ou rasgado: vale muito fazer 1 ou 2 aulas com professor de canto ou fonoaudiólogo que trabalhe com voz distorcida. Eu não consigo ouvir se há esforço indevido na garganta, e um profissional resolve isso em uma sessão.",
+    "en": "If you scream or use a raspy voice: take 1 or 2 lessons with a singing teacher or speech therapist who works with distorted voice. I cannot hear whether you are straining your throat, and a professional can sort that out in one session."
+   }
+  ]
+ },
+ "routine": {
+  "standard": [
+   {
+    "id": "b0",
+    "minutes": 10,
+    "title": {
+     "pt-BR": "Aquecimento de mãos e voz",
+     "en": "Hand and voice warm-up"
+    },
+    "desc": {
+     "pt-BR": "Mãos 5 min, voz 5 min (detalhe abaixo)",
+     "en": "Hands 5 min, voice 5 min (details below)"
+    }
+   },
+   {
+    "id": "b1",
+    "minutes": 20,
+    "title": {
+     "pt-BR": "Técnica de guitarra base",
+     "en": "Rhythm guitar technique"
+    },
+    "desc": {
+     "pt-BR": "Foco do dia pela rotação semanal (tempo e mão direita, acordes, ouvido, encaixe), sempre com metrônomo",
+     "en": "Focus of the day from the weekly rotation (tempo and right hand, chords, ear, locking in), always with the metronome"
+    }
+   },
+   {
+    "id": "b2",
+    "minutes": 10,
+    "title": {
+     "pt-BR": "Técnica vocal",
+     "en": "Vocal technique"
+    },
+    "desc": {
+     "pt-BR": "Respiração e apoio, articulação, trabalho em trechos das músicas, em volume de estudo",
+     "en": "Breathing and support, articulation, work on song passages, at practice volume"
+    }
+   },
+   {
+    "id": "b3",
+    "minutes": 15,
+    "title": {
+     "pt-BR": "Voz e guitarra juntos",
+     "en": "Voice and guitar together"
+    },
+    "desc": {
+     "pt-BR": "Escada de coordenação e exercícios de dissociação",
+     "en": "Coordination ladder and dissociation exercises"
+    }
+   },
+   {
+    "id": "b4",
+    "minutes": 15,
+    "title": {
+     "pt-BR": "Repertório",
+     "en": "Repertoire"
+    },
+    "desc": {
+     "pt-BR": "Aprender e fechar as músicas pelo método de 4 passos (veja a seção das fichas) e atacar os trechos difíceis das fichas",
+     "en": "Learn and close songs with the 4-step method and attack the hard spots on the song cards"
+    }
+   },
+   {
+    "id": "log",
+    "minutes": 5,
+    "title": {
+     "pt-BR": "Registro",
+     "en": "Log"
+    },
+    "desc": {
+     "pt-BR": "Caderno: BPM alcançado, a prioridade de amanhã e a sensação da voz de 0 a 10",
+     "en": "Notebook: BPM reached, tomorrow's priority and how the voice feels from 0 to 10"
+    }
+   }
+  ],
+  "shortDayNote": {
+   "pt-BR": "Se num dia só der para 45 minutos, faça o aquecimento, o bloco 2 e o bloco 4, e jogue o repertório para o dia seguinte. Nunca corte o aquecimento.",
+   "en": "If you only have 45 minutes, do the warm-up, block 2 and block 4, and push the repertoire to the next day. Never cut the warm-up."
+  },
+  "setPhase": [
+   {
+    "id": "warmup",
+    "minutes": 10,
+    "title": {
+     "pt-BR": "Aquecimento",
+     "en": "Warm-up"
+    },
+    "desc": {
+     "pt-BR": "O mesmo de sempre",
+     "en": "The same as always"
+    }
+   },
+   {
+    "id": "maint",
+    "minutes": 10,
+    "title": {
+     "pt-BR": "Manutenção técnica",
+     "en": "Technical maintenance"
+    },
+    "desc": {
+     "pt-BR": "Um exercício de cada pilar em rotação: batida ou downpicking em ciclos de 3 min a 90% do andamento mais rápido do set, uma troca de acordes, uma parada seca e uma checagem de afinação de ouvido",
+     "en": "One exercise from each pillar in rotation: strumming or downpicking in 3-minute rounds at 90% of the fastest tempo in the set, one chord change, one dead stop and one tune-by-ear check"
+    }
+   },
+   {
+    "id": "voice",
+    "minutes": 5,
+    "title": {
+     "pt-BR": "Voz",
+     "en": "Voice"
+    },
+    "desc": {
+     "pt-BR": "Apoio e recuperação (\"ssss\" pulsado, vibração de lábios)",
+     "en": "Support and recovery (pulsed \"ssss\", lip trills)"
+    }
+   },
+   {
+    "id": "set",
+    "minutes": 40,
+    "title": {
+     "pt-BR": "Bloco de set",
+     "en": "Set block"
+    },
+    "desc": {
+     "pt-BR": "Rodadas de músicas seguidas, no nível 5 (detalhe em cada semana)",
+     "en": "Rounds of songs back to back, at level 5 (details in each week)"
+    }
+   },
+   {
+    "id": "log",
+    "minutes": 5,
+    "title": {
+     "pt-BR": "Registro",
+     "en": "Log"
+    },
+    "desc": {
+     "pt-BR": "Nota de 0 a 10 para pegada e voz, e os pontos em que a coisa caiu",
+     "en": "A 0 to 10 score for grip and voice, and the points where things dropped"
+    }
+   }
+  ],
+  "setPhaseFromWeek": 9
+ },
+ "warmup": {
+  "hands": [
+   {
+    "pt-BR": "Alongue suavemente punhos e dedos, 30 segundos de cada lado, sem forçar.",
+    "en": "Gently stretch wrists and fingers, 30 seconds each side, without forcing."
+   },
+   {
+    "pt-BR": "2 minutos de palhetada alternada relaxada em corda solta, a 60 a 80 BPM.",
+    "en": "2 minutes of relaxed alternate picking on open strings at 60 to 80 BPM."
+   },
+   {
+    "pt-BR": "1 minuto de \"aranha\" lenta com a mão esquerda nas 4 primeiras casas, a 60 BPM.",
+    "en": "1 minute of slow left-hand \"spider\" on the first 4 frets at 60 BPM."
+   },
+   {
+    "pt-BR": "1 minuto de downpicking leve a 100 BPM, só para soltar o pulso.",
+    "en": "1 minute of light downpicking at 100 BPM, just to loosen the wrist."
+   }
+  ],
+  "voice": [
+   {
+    "pt-BR": "Respiração: inspire em 4 tempos e solte em \"ssss\" em 8 tempos, 3 vezes.",
+    "en": "Breathing: inhale for 4 counts and release on \"ssss\" for 8 counts, 3 times."
+   },
+   {
+    "pt-BR": "Vibração de lábios deslizando do grave ao agudo, 1 minuto.",
+    "en": "Lip trills sliding from low to high, 1 minute."
+   },
+   {
+    "pt-BR": "Zumbido com a boca fechada (\"mmm\") em notas confortáveis, 1 minuto.",
+    "en": "Humming with the mouth closed (\"mmm\") on comfortable notes, 1 minute."
+   },
+   {
+    "pt-BR": "Fala projetada crescendo aos poucos, de 30% a 60% do volume. Só depois use a voz de trabalho.",
+    "en": "Projected speech growing gradually from 30% to 60% volume. Only then use your working voice."
+   }
+  ]
+ },
+ "rotation": [
+  {
+   "day": 1,
+   "rest": false,
+   "guitar": {
+    "pt-BR": "Tempo e mão direita: subdivisões, downpicking e alternada, batida, dinâmica",
+    "en": "Tempo and right hand: subdivisions, downpicking and alternate picking, strumming, dynamics"
+   },
+   "voice": {
+    "pt-BR": "Respiração e apoio",
+    "en": "Breathing and support"
+   }
+  },
+  {
+   "day": 2,
+   "rest": false,
+   "guitar": {
+    "pt-BR": "Mão esquerda e acordes: power chords, acordes abertos, pestanas, trocas, silenciamento",
+    "en": "Left hand and chords: power chords, open chords, barre chords, changes, muting"
+   },
+   "voice": {
+    "pt-BR": "Afinação e tom",
+    "en": "Pitch and key"
+   }
+  },
+  {
+   "day": 3,
+   "rest": false,
+   "guitar": {
+    "pt-BR": "Mão direita aplicada: arpejos, batida com ghost strums, abafos e palm mute",
+    "en": "Applied right hand: arpeggios, strumming with ghost strums, muting and palm mute"
+   },
+   "voice": {
+    "pt-BR": "Dicção e articulação",
+    "en": "Diction and articulation"
+   }
+  },
+  {
+   "day": 4,
+   "rest": false,
+   "guitar": {
+    "pt-BR": "Ouvido e teoria prática: tirar um trecho de ouvido, campo harmônico, afinar de ouvido",
+    "en": "Ear and practical theory: take a passage by ear, harmonized scale, tune by ear"
+   },
+   "voice": {
+    "pt-BR": "Dinâmica vocal e voz cantada (grito com cuidado)",
+    "en": "Vocal dynamics and sung voice (careful with screaming)"
+   }
+  },
+  {
+   "day": 5,
+   "rest": false,
+   "guitar": {
+    "pt-BR": "Groove e encaixe: bateria de apoio, mudanças de andamento, breaks",
+    "en": "Groove and locking in: backing drums, tempo changes, breaks"
+   },
+   "voice": {
+    "pt-BR": "Resistência curta e backing vocal",
+    "en": "Short endurance and backing vocals"
+   }
+  },
+  {
+   "day": 6,
+   "rest": false,
+   "guitar": {
+    "pt-BR": "Ensaio com a banda e ritual de revisão",
+    "en": "Band rehearsal and review ritual"
+   },
+   "voice": {
+    "pt-BR": "Voz de ensaio",
+    "en": "Rehearsal voice"
+   }
+  },
+  {
+   "day": 7,
+   "rest": true,
+   "guitar": {
+    "pt-BR": "Descanso total de voz e mãos",
+    "en": "Full rest for voice and hands"
+   },
+   "voice": {
+    "pt-BR": "Descanso",
+    "en": "Rest"
+   }
+  }
+ ],
+ "ladder": {
+  "levels": [
+   {
+    "level": 0,
+    "guitar": {
+     "pt-BR": "Loop de 1 a 2 compassos, palm mute em colcheias",
+     "en": "Loop of 1 to 2 bars, palm-muted eighth notes"
+    },
+    "voice": {
+     "pt-BR": "Nenhuma (só conferir que a mão está automática)",
+     "en": "None (just check that the hand is automatic)"
+    },
+    "tempo": {
+     "pt-BR": "100%",
+     "en": "100%"
+    },
+    "volume": {
+     "pt-BR": "Estudo",
+     "en": "Practice"
+    }
+   },
+   {
+    "level": 1,
+    "guitar": {
+     "pt-BR": "Mesmo loop",
+     "en": "Same loop"
+    },
+    "voice": {
+     "pt-BR": "Contar \"1-2-3-4\" e depois falar frases da letra, sem melodia, uma sílaba por batida",
+     "en": "Count \"1-2-3-4\", then speak lyric phrases with no melody, one syllable per beat"
+    },
+    "tempo": {
+     "pt-BR": "70%",
+     "en": "70%"
+    },
+    "volume": {
+     "pt-BR": "Estudo",
+     "en": "Practice"
+    }
+   },
+   {
+    "level": 2,
+    "guitar": {
+     "pt-BR": "Riff real da música",
+     "en": "Real riff of the song"
+    },
+    "voice": {
+     "pt-BR": "Letra falada no ritmo real das palavras",
+     "en": "Lyrics spoken in the real rhythm of the words"
+    },
+    "tempo": {
+     "pt-BR": "70%",
+     "en": "70%"
+    },
+    "volume": {
+     "pt-BR": "Estudo",
+     "en": "Practice"
+    }
+   },
+   {
+    "level": 3,
+    "guitar": {
+     "pt-BR": "Riff real",
+     "en": "Real riff"
+    },
+    "voice": {
+     "pt-BR": "Cantada ou gritada, em volume de estudo",
+     "en": "Sung or screamed, at practice volume"
+    },
+    "tempo": {
+     "pt-BR": "70 a 85%",
+     "en": "70 to 85%"
+    },
+    "volume": {
+     "pt-BR": "Cerca de 60% do show",
+     "en": "About 60% of show volume"
+    }
+   },
+   {
+    "level": 4,
+    "guitar": {
+     "pt-BR": "Riff real",
+     "en": "Real riff"
+    },
+    "voice": {
+     "pt-BR": "Cantada ou gritada",
+     "en": "Sung or screamed"
+    },
+    "tempo": {
+     "pt-BR": "100%",
+     "en": "100%"
+    },
+    "volume": {
+     "pt-BR": "Cerca de 60% do show",
+     "en": "About 60% of show volume"
+    }
+   },
+   {
+    "level": 5,
+    "guitar": {
+     "pt-BR": "Música inteira",
+     "en": "Whole song"
+    },
+    "voice": {
+     "pt-BR": "Intensidade de show",
+     "en": "Show intensity"
+    },
+    "tempo": {
+     "pt-BR": "100%",
+     "en": "100%"
+    },
+    "volume": {
+     "pt-BR": "Ensaio ou show",
+     "en": "Rehearsal or show"
+    }
+   }
+  ],
+  "rule": {
+   "pt-BR": "Suba um nível quando fizer 3 passadas seguidas sem parar e sem a mão mudar de som. Se se perder, desça um nível na mesma música e só volte depois que a mão estiver automática.",
+   "en": "Go up a level after 3 passes in a row without stopping and without the hand changing its sound. If you get lost, go down one level on the same song and only return once the hand is automatic."
+  }
+ },
+ "dissociation": {
+  "intro": {
+   "pt-BR": "Faça os exercícios com a mão em colcheias de palm mute na corda solta, com o metrônomo a 80 BPM, e bata o pé nos tempos. Pé, mão e voz são três camadas independentes. Cada exercício dura 2 minutos, e só se passa ao seguinte depois de 3 passadas limpas.",
+   "en": "Do the exercises with the hand playing palm-muted eighth notes on an open string, metronome at 80 BPM, tapping your foot on the beats. Foot, hand and voice are three independent layers. Each exercise lasts 2 minutes, and you only move on after 3 clean passes."
+  },
+  "exercises": [
+   {
+    "n": 1,
+    "title": {
+     "pt-BR": "Voz nos tempos",
+     "en": "Voice on the beats"
+    },
+    "desc": {
+     "pt-BR": "Fale \"1, 2, 3, 4\" junto com o pé, com a mão em colcheias.",
+     "en": "Say \"1, 2, 3, 4\" with the foot, with the hand in eighth notes."
+    }
+   },
+   {
+    "n": 2,
+    "title": {
+     "pt-BR": "Voz só nos tempos 2 e 4",
+     "en": "Voice only on beats 2 and 4"
+    },
+    "desc": {
+     "pt-BR": "Diga \"pá\" nesses tempos (a posição da caixa), calado nos outros.",
+     "en": "Say \"pa\" on those beats (the snare position), silent on the others."
+    }
+   },
+   {
+    "n": 3,
+    "title": {
+     "pt-BR": "Voz no contratempo",
+     "en": "Voice on the off-beat"
+    },
+    "desc": {
+     "pt-BR": "Diga \"e\" só no \"e\" de cada tempo (1 **e** 2 **e** 3 **e** 4 **e**).",
+     "en": "Say \"and\" only on the \"and\" of each beat (1 and 2 and 3 and 4 and)."
+    }
+   },
+   {
+    "n": 4,
+    "title": {
+     "pt-BR": "Voz antecipada",
+     "en": "Anticipated voice"
+    },
+    "desc": {
+     "pt-BR": "Fale uma frase de 4 sílabas começando no \"e\" do tempo 4, para cair no tempo 1. É a entrada \"antes do 1\" que aparece muito no punk.",
+     "en": "Speak a 4-syllable phrase starting on the \"and\" of beat 4 so it lands on beat 1. It is the \"before the 1\" entrance that is common in punk."
+    }
+   },
+   {
+    "n": 5,
+    "title": {
+     "pt-BR": "Voz em semicolcheias",
+     "en": "Voice in sixteenth notes"
+    },
+    "desc": {
+     "pt-BR": "Diga \"ta-ka-ta-ka\" (4 sílabas por tempo) com a mão em colcheias, como nos versos rápidos.",
+     "en": "Say \"ta-ka-ta-ka\" (4 syllables per beat) with the hand in eighth notes, as in fast verses."
+    }
+   },
+   {
+    "n": 6,
+    "title": {
+     "pt-BR": "Mão com outro padrão",
+     "en": "Different hand pattern"
+    },
+    "desc": {
+     "pt-BR": "Troque a mão para o galope (colcheia e duas semicolcheias) e depois para um riff sincopado, mantendo a voz reta, e depois inverta.",
+     "en": "Switch the hand to the gallop (an eighth and two sixteenths) and then to a syncopated riff, keeping the voice straight, then reverse."
+    }
+   }
+  ],
+  "tail": {
+   "pt-BR": "De 70 a 80 BPM suba de 5 em 5 até o andamento das suas músicas, pela regra do 3 de 3.",
+   "en": "From 70 to 80 BPM, go up 5 at a time to the tempo of your songs, using the 3-of-3 rule."
+  }
+ },
+ "lyricMap": {
+  "intro": {
+   "pt-BR": "Imprima a letra de cada música e marque:"
+  },
+  "marks": [
+   {
+    "pt-BR": "O tempo 1 de cada compasso (um traço vertical)."
+   },
+   {
+    "pt-BR": "Onde você respira (uma barra inclinada)."
+   },
+   {
+    "pt-BR": "A sílaba que cai no tempo 1 (sublinhada)."
+   },
+   {
+    "pt-BR": "Onde a voz entra antes do 1 (uma seta)."
+   }
+  ],
+  "tip": {
+   "pt-BR": "Antes de pegar a guitarra, bata o ritmo das palavras na coxa com a mão direita enquanto fala a letra. Se a coxa e a boca andam juntas, a guitarra vai ser o passo fácil."
+  }
+ },
+ "lost": [
+  {
+   "symptom": {
+    "pt-BR": "Perco a voz quando o riff muda"
+   },
+   "cause": {
+    "pt-BR": "A mão ainda não está automática"
+   },
+   "train": {
+    "pt-BR": "Voltar ao nível 0 e repetir o riff em loop de 8 vezes antes de colocar a voz"
+   }
+  },
+  {
+   "symptom": {
+    "pt-BR": "Entro na hora errada"
+   },
+   "cause": {
+    "pt-BR": "Entrada antecipada ou contagem fraca"
+   },
+   "train": {
+    "pt-BR": "Dissociação 4 e contar os compassos em voz baixa antes de entrar"
+   }
+  },
+  {
+   "symptom": {
+    "pt-BR": "Voz e mão aceleram juntas"
+   },
+   "cause": {
+    "pt-BR": "Falta de relógio interno"
+   },
+   "train": {
+    "pt-BR": "Metrônomo só no tempo 1 e pé marcando"
+   }
+  },
+  {
+   "symptom": {
+    "pt-BR": "Falta ar no meio da frase"
+   },
+   "cause": {
+    "pt-BR": "Respiração fora do lugar"
+   },
+   "train": {
+    "pt-BR": "Mapa da letra e respiração com \"ssss\" pulsado no ritmo da mão"
+   }
+  }
+ ],
+ "catalog": {
+  "tempo": [
+   {
+    "name": {
+     "pt-BR": "Subdivisões"
+    },
+    "what": {
+     "pt-BR": "Dividir o tempo em 1, 2, 3 ou 4 partes (semínima, colcheia, tercina, semicolcheia)"
+    },
+    "train": {
+     "pt-BR": "Nota única em corda solta, contando em voz alta, 5 min por subdivisão, metrônomo entre 70 e 90 BPM"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Click só no tempo 1"
+    },
+    "what": {
+     "pt-BR": "Metrônomo marcando apenas o primeiro tempo do compasso"
+    },
+    "train": {
+     "pt-BR": "Comece com click em todos os tempos e tire um de cada vez; batida estável por 3 min"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Síncopa e contratempo"
+    },
+    "what": {
+     "pt-BR": "Acentos fora dos tempos, comuns em riffs de groove"
+    },
+    "train": {
+     "pt-BR": "Tocar só nos \"e\" (1 e 2 e) e depois misturar tempos e \"e\" em padrões de 2 compassos"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Encaixe com bumbo e caixa"
+    },
+    "what": {
+     "pt-BR": "Palhetada coincidindo com o bumbo, sem correr nem arrastar"
+    },
+    "train": {
+     "pt-BR": "Bateria de apoio, uma nota por tempo em cima do bumbo, e conferência na forma de onda"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Mudança de andamento e meio tempo"
+    },
+    "what": {
+     "pt-BR": "Virada de velocidade ou de \"peso\" no meio da música"
+    },
+    "train": {
+     "pt-BR": "Loop de 2 compassos antes e 2 depois da virada, trocando o BPM do metrônomo no ponto da mudança"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Breaks e paradas"
+    },
+    "what": {
+     "pt-BR": "Cortes e silêncios combinados com a banda"
+    },
+    "train": {
+     "pt-BR": "Contar os compassos de silêncio em voz baixa e voltar no 1, primeiro com metrônomo e depois com bateria"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Posição em relação ao click"
+    },
+    "what": {
+     "pt-BR": "Tocar à frente, no centro ou atrás do tempo muda a pegada"
+    },
+    "train": {
+     "pt-BR": "Gravar com click e olhar a forma de onda; punk costuma pedir à frente, groove pede no centro"
+    }
+   }
+  ],
+  "right": [
+   {
+    "name": {
+     "pt-BR": "Downpicking"
+    },
+    "what": {
+     "pt-BR": "Todas as notas para baixo"
+    },
+    "train": {
+     "pt-BR": "Pulso solto e amplitude mínima, em ciclos de 1 min tocando e 30 s de pausa"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Palhetada alternada"
+    },
+    "what": {
+     "pt-BR": "Baixo e cima contínuos, base das semicolcheias e do galope"
+    },
+    "train": {
+     "pt-BR": "Mão-motor: o braço nunca para; acentue os tempos; de 60 a 100 BPM"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Batida (strumming)"
+    },
+    "what": {
+     "pt-BR": "Padrões de acorde com a palheta atravessando as cordas"
+    },
+    "train": {
+     "pt-BR": "Padrão ↓ ↓↑ ↑↓↑ em acorde aberto, 3 min a 90 BPM; o 3º tempo é uma batida fantasma (a mão desce sem tocar)"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Arpejo com palheta"
+    },
+    "what": {
+     "pt-BR": "Tocar as notas do acorde uma a uma"
+    },
+    "train": {
+     "pt-BR": "Padrão baixo-cima em acordes abertos, de 60 a 90 BPM, no timbre limpo"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Palm mute (abafo)"
+    },
+    "what": {
+     "pt-BR": "Borda da mão abafando as cordas perto da ponte"
+    },
+    "train": {
+     "pt-BR": "Gradiente de 5 níveis; cerca de 10 min por semana, no dia de mão direita (explicação completa abaixo)"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Dinâmica e acentos"
+    },
+    "what": {
+     "pt-BR": "Variar a intensidade pela força e pela profundidade da palhetada"
+    },
+    "train": {
+     "pt-BR": "3 níveis (suave, médio, forte) e passar de um para outro em 1 compasso"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Postura e ergonomia"
+    },
+    "what": {
+     "pt-BR": "Altura da guitarra, ângulo do pulso, tipo e espessura da palheta"
+    },
+    "train": {
+     "pt-BR": "Teste a correia na altura do palco, relaxe os ombros e compare espessuras de palheta até achar a que dá o som mais uniforme"
+    }
+   }
+  ],
+  "left": [
+   {
+    "name": {
+     "pt-BR": "Power chords"
+    },
+    "what": {
+     "pt-BR": "Raiz e quinta (com oitava), formas de 6ª e 5ª corda"
+    },
+    "train": {
+     "pt-BR": "Percorrer o braço pelas notas de uma música; uma troca por compasso, de 100 a 140 BPM"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Acordes abertos"
+    },
+    "what": {
+     "pt-BR": "C, D, E, G, A, Am, Dm, Em"
+    },
+    "train": {
+     "pt-BR": "Pares de troca (Em–Am, C–G, D–A), uma por compasso, de 70 a 100 BPM"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Pestanas (barre chords)"
+    },
+    "what": {
+     "pt-BR": "Acordes com o indicador cobrindo as cordas (F, Bm, formas de E e de A)"
+    },
+    "train": {
+     "pt-BR": "1 min de pestana e 30 s de pausa, conferindo nota por nota"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Acordes com cor (7ª, sus2, sus4, add9)"
+    },
+    "what": {
+     "pt-BR": "Variações comuns em indie e pop-rock"
+    },
+    "train": {
+     "pt-BR": "Aprender 4 formas (Asus2, Dsus4, Cadd9, Em7) e usá-las em progressões que você já toca"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Troca rápida e dedo-guia"
+    },
+    "what": {
+     "pt-BR": "Mudar de acorde mantendo um dedo em comum"
+    },
+    "train": {
+     "pt-BR": "Preparar a troca no \"e\" anterior e treinar sem palheta com o metrônomo"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Silenciamento"
+    },
+    "what": {
+     "pt-BR": "Calar as cordas com a mão esquerda e com a palma direita"
+    },
+    "train": {
+     "pt-BR": "Parada seca em timbre limpo, 5 seguidas sem ruído"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Ligados (hammer-on, pull-off, slide)"
+    },
+    "what": {
+     "pt-BR": "Notas feitas sem palhetada, comuns em riffs de groove"
+    },
+    "train": {
+     "pt-BR": "3 min numa corda e depois nos riffs do repertório"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Bends e vibrato (opcional)"
+    },
+    "what": {
+     "pt-BR": "Expressividade em linhas e riffs melódicos"
+    },
+    "train": {
+     "pt-BR": "5 min por semana, conferindo a nota-alvo com o afinador"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Pressão e relaxamento"
+    },
+    "what": {
+     "pt-BR": "Apertar só o necessário"
+    },
+    "train": {
+     "pt-BR": "Em cada exercício, aliviar a pressão e checar se a nota continua limpa; previne dor e cansaço"
+    }
+   }
+  ],
+  "ear": [
+   {
+    "name": {
+     "pt-BR": "Afinar de ouvido"
+    },
+    "what": {
+     "pt-BR": "Afinar a guitarra a partir de uma corda de referência"
+    },
+    "train": {
+     "pt-BR": "1 vez por semana, afine sem afinador e depois confira"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Intervalos e maior/menor"
+    },
+    "what": {
+     "pt-BR": "Distinguir terça maior e menor, quinta justa"
+    },
+    "train": {
+     "pt-BR": "5 min: toque dois acordes, diga se é maior ou menor e confira"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Campo harmônico"
+    },
+    "what": {
+     "pt-BR": "Quais acordes combinam dentro de um tom (I, IV, V, vi)"
+    },
+    "train": {
+     "pt-BR": "Escolher um tom por semana e tocar as progressões I–V–vi–IV e I–IV–V"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Capo e transposição"
+    },
+    "what": {
+     "pt-BR": "Subir ou descer o tom de uma música"
+    },
+    "train": {
+     "pt-BR": "Transpor uma música do set em 2 tons e tocar, com e sem capo"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Tirar música de ouvido"
+    },
+    "what": {
+     "pt-BR": "Descobrir acordes e riffs só ouvindo"
+    },
+    "train": {
+     "pt-BR": "15 min por semana, 1 trecho de 4 a 8 compassos a 50 a 70% do andamento"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Estrutura da música"
+    },
+    "what": {
+     "pt-BR": "Intro, verso, refrão, ponte e final"
+    },
+    "train": {
+     "pt-BR": "Mapear a estrutura de cada música nova (passo 1 do método de 4 passos)"
+    }
+   }
+  ],
+  "voice": [
+   {
+    "name": {
+     "pt-BR": "Respiração e apoio"
+    },
+    "what": {
+     "pt-BR": "Controlar o ar para sustentar frases e volume"
+    },
+    "train": {
+     "pt-BR": "\"ssss\" pulsado e frases longas, 3 a 5 min por sessão"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Afinação"
+    },
+    "what": {
+     "pt-BR": "Acertar as notas e manter até o fim da frase"
+    },
+    "train": {
+     "pt-BR": "Cantar notas com um afinador no celular e cantar sobre uma nota de referência"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Extensão e tom"
+    },
+    "what": {
+     "pt-BR": "Descobrir a faixa confortável e o tom certo de cada música"
+    },
+    "train": {
+     "pt-BR": "Anotar a nota mais grave e a mais aguda confortáveis e conferir o tom de cada música do set"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Dicção e articulação"
+    },
+    "what": {
+     "pt-BR": "Consoantes claras em andamento rápido"
+    },
+    "train": {
+     "pt-BR": "\"ta-ka-ta-ka\" e trava-línguas no ritmo do metrônomo"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Voz cantada, falada e gritada"
+    },
+    "what": {
+     "pt-BR": "Os modos de voz que o repertório pede"
+    },
+    "train": {
+     "pt-BR": "Alternar na mesma frase; o grito só com técnica segura e acompanhamento profissional"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Dinâmica vocal"
+    },
+    "what": {
+     "pt-BR": "Do suave ao forte, ataque e final de frase"
+    },
+    "train": {
+     "pt-BR": "Cantar o mesmo trecho em 3 intensidades"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Backing vocal e segunda voz"
+    },
+    "what": {
+     "pt-BR": "Cantar uma linha de apoio, por exemplo uma terça acima ou abaixo"
+    },
+    "train": {
+     "pt-BR": "Cantar a terça sobre a melodia com um violão ou teclado de referência"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Resistência e saúde vocal"
+    },
+    "what": {
+     "pt-BR": "Aguentar um set sem perder a voz"
+    },
+    "train": {
+     "pt-BR": "Rodadas crescentes de 15, 25 e 45 min, descanso semanal e hidratação"
+    }
+   }
+  ],
+  "stage": [
+   {
+    "name": {
+     "pt-BR": "Voz com guitarra"
+    },
+    "what": {
+     "pt-BR": "Cantar e tocar ao mesmo tempo"
+    },
+    "train": {
+     "pt-BR": "Escada de 6 níveis e dissociação rítmica (seção \"Cantar e tocar ao mesmo tempo\")"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Timbre e pedais"
+    },
+    "what": {
+     "pt-BR": "Ajustar amp e pedais para cada tipo de música"
+    },
+    "train": {
+     "pt-BR": "Salvar 2 ajustes (limpo e crunch) e treinar a troca de pedal sem perder o tempo"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Presença de palco"
+    },
+    "what": {
+     "pt-BR": "Tocar em pé, se mexer e falar com o público"
+    },
+    "train": {
+     "pt-BR": "Treinar em pé, com a correia na altura do palco, e falar 10 a 15 s entre as músicas"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Resistência"
+    },
+    "what": {
+     "pt-BR": "Manter pegada e voz até o fim do set"
+    },
+    "train": {
+     "pt-BR": "Rodadas de músicas seguidas e simulações de show"
+    }
+   },
+   {
+    "name": {
+     "pt-BR": "Gravar e revisar"
+    },
+    "what": {
+     "pt-BR": "Ouvir a si mesmo com método"
+    },
+    "train": {
+     "pt-BR": "Ritual de revisão semanal"
+    }
+   }
+  ]
+ },
+ "fundamentals": [
+  {
+   "id": "palm-mute-abafamento-com-a-palma",
+   "n": 1,
+   "title": {
+    "pt-BR": "Palm mute (abafamento com a palma)"
+   },
+   "sections": [
+    {
+     "label": {
+      "pt-BR": "O que é"
+     },
+     "text": {
+      "pt-BR": "Você apoia a borda da mão direita sobre as cordas, perto da ponte, e a nota sai curta e seca, com peso. É o som \"abafado\" das colcheias do hardcore."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Por que importa"
+     },
+     "text": {
+      "pt-BR": "O contraste entre trecho abafado e trecho aberto é metade da energia da música, e um palm mute que muda de som a cada andamento desmonta o groove da banda."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Posição da mão"
+     },
+     "text": {
+      "pt-BR": "Use a borda externa da palma, a parte carnuda do lado do dedo mindinho, pousada sobre as cordas. A base da mão fica como uma dobradiça: ela não anda, e quem se move é o pulso com a palheta."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Ponto de contato"
+     },
+     "text": {
+      "pt-BR": "Procure a faixa de cerca de 1 cm logo antes das selas da ponte (as pecinhas por onde cada corda passa)."
+     },
+     "items": [
+      {
+       "pt-BR": "Em cima das selas: quase não abafa e o som fica metálico e \"clicado\"."
+      },
+      {
+       "pt-BR": "Muito para o lado do braço: abafa demais e vira um \"tum\" sem altura de nota."
+      },
+      {
+       "pt-BR": "No ponto certo: você reconhece qual é a nota, o ataque é seco e o som some rápido."
+      }
+     ]
+    },
+    {
+     "label": {
+      "pt-BR": "Controle de volume e pressão"
+     },
+     "text": {
+      "pt-BR": "A pressão da mão é o \"botão\" do abafamento. Leve demais deixa a corda soar; forte demais mata a nota. Para achar o seu ponto, faça o **gradiente de 5 níveis** na 6ª corda solta a 80 BPM, com 4 compassos de colcheias em cada nível:"
+     },
+     "items": [
+      {
+       "pt-BR": "Mão levantada (corda totalmente aberta)."
+      },
+      {
+       "pt-BR": "Mão encostada de leve."
+      },
+      {
+       "pt-BR": "Ponto alvo: nota reconhecível, sustain curtinho."
+      },
+      {
+       "pt-BR": "Pressionando mais."
+      },
+      {
+       "pt-BR": "Pressionando tudo (som morto)."
+      }
+     ]
+    },
+    {
+     "label": {
+      "pt-BR": "Erros comuns"
+     },
+     "text": {
+      "pt-BR": ""
+     },
+     "items": [
+      {
+       "pt-BR": "A pressão sobe quando a música acelera (a mão tensiona com a pressa) e cai quando fica lenta."
+      },
+      {
+       "pt-BR": "A mão desliza a cada palhetada em vez de ficar ancorada."
+      },
+      {
+       "pt-BR": "O ponto de contato \"anda\" para o lado do braço conforme você cansa."
+      },
+      {
+       "pt-BR": "Ombro e cotovelo duros, que passam a tensão para a mão."
+      },
+      {
+       "pt-BR": "A primeira nota de cada compasso sai mais forte que as outras."
+      }
+     ]
+    },
+    {
+     "label": {
+      "pt-BR": "Como corrigir"
+     },
+     "text": {
+      "pt-BR": "Estude no timbre limpo (a distorção disfarça tudo), use sempre a mesma palheta firme (1,0 mm ou mais) e ao fim de cada tentativa sacuda a mão por 2 segundos e retome com o mesmo nível 3. Suba o BPM só quando o som estiver igual ao do andamento anterior."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": ""
+     },
+     "text": {
+      "pt-BR": "Depois fixe o nível 3 e toque 4 compassos a 80, a 100 e a 120 BPM. O som precisa ser o mesmo nos três andamentos; se não for, sua pressão está mudando com a velocidade, que é exatamente o seu problema hoje."
+     },
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "downpicking-so-palhetadas-para-baixo",
+   "n": 2,
+   "title": {
+    "pt-BR": "Downpicking (só palhetadas para baixo)"
+   },
+   "sections": [
+    {
+     "label": {
+      "pt-BR": "O que é"
+     },
+     "text": {
+      "pt-BR": "Toda nota é tocada com a palheta descendo, sem alternar."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Por que importa"
+     },
+     "text": {
+      "pt-BR": "O som fica mais cheio, agressivo e uniforme, e quase todo riff de colcheias do punk e do hardcore é feito assim."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Como fazer"
+     },
+     "text": {
+      "pt-BR": "O movimento vem do pulso (como girar uma maçaneta ou sacudir uma gota de água da mão), pequeno e rápido. A palheta só precisa atravessar a corda."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Erros comuns"
+     },
+     "text": {
+      "pt-BR": ""
+     },
+     "items": [
+      {
+       "pt-BR": "Palheta funda demais, que \"arrasta\" na corda e trava."
+      },
+      {
+       "pt-BR": "Movimento vindo do cotovelo ou do ombro."
+      },
+      {
+       "pt-BR": "Antebraço duro, que queima em 30 segundos."
+      },
+      {
+       "pt-BR": "Segurar a palheta apertando com força."
+      }
+     ]
+    },
+    {
+     "label": {
+      "pt-BR": "Como corrigir"
+     },
+     "text": {
+      "pt-BR": "Reduza a amplitude até quase não ver a mão mexer, segure a palheta com firmeza mas sem apertar, e trabalhe em ciclos de 1 minuto tocando e 30 segundos de pausa. Bata o pé no tempo; o pé é o seu cronômetro."
+     },
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "palhetada-alternada-e-a-mao-motor",
+   "n": 3,
+   "title": {
+    "pt-BR": "Palhetada alternada e a \"mão-motor\""
+   },
+   "sections": [
+    {
+     "label": {
+      "pt-BR": "O que é"
+     },
+     "text": {
+      "pt-BR": "Alternar para baixo e para cima de forma contínua. Em semicolcheias e no \"galope\" (uma colcheia seguida de duas semicolcheias) é a única forma de manter o ritmo."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "A mão-motor"
+     },
+     "text": {
+      "pt-BR": "Mantenha o braço sempre em movimento, mesmo nos tempos em que a palheta passa sem tocar a corda (palhetada \"fantasma\"). Isso fixa o tempo no seu corpo e libera a cabeça para cantar, porque a mão não precisa mais de atenção consciente."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Erros comuns"
+     },
+     "text": {
+      "pt-BR": "A palhetada para cima sai mais fraca, o braço para nas pausas, e os acentos caem nas notas erradas."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Como corrigir"
+     },
+     "text": {
+      "pt-BR": "Conte em voz alta \"1 e 2 e 3 e 4 e\", acentue os tempos e deixe o \"e\" mais leve. Grave e compare o volume das descidas e das subidas."
+     },
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "power-chords-limpos-e-silenciamento-de-cordas",
+   "n": 4,
+   "title": {
+    "pt-BR": "Power chords limpos e silenciamento de cordas"
+   },
+   "sections": [
+    {
+     "label": {
+      "pt-BR": "O que é"
+     },
+     "text": {
+      "pt-BR": "Dois ou três sons: a nota raiz, a quinta e, se quiser, a oitava. O indicador pisa a raiz, o anular pisa a quinta (uma corda acima e duas casas à frente) e o mindinho pisa a oitava (na corda seguinte, mesma casa do anular)."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Por que importa"
+     },
+     "text": {
+      "pt-BR": "Cordas que soam sem querer sujam o riff e a mistura com o baixo, e em hardcore tudo é curto e seco: o silêncio é tão importante quanto a nota."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Erros comuns"
+     },
+     "text": {
+      "pt-BR": ""
+     },
+     "items": [
+      {
+       "pt-BR": "Cordas graves ou agudas soando fora da forma."
+      },
+      {
+       "pt-BR": "Apertar com força demais, o que cansa e puxa a afinação."
+      },
+      {
+       "pt-BR": "Dedos \"tombando\" e abafando a nota errada."
+      }
+     ]
+    },
+    {
+     "label": {
+      "pt-BR": "Como corrigir"
+     },
+     "text": {
+      "pt-BR": ""
+     },
+     "items": [
+      {
+       "pt-BR": "Toque a forma nota por nota e confirme que cada uma soa."
+      },
+      {
+       "pt-BR": "Toque junto e confirme que nada mais soa."
+      },
+      {
+       "pt-BR": "Deixe a ponta do indicador encostar de leve nas cordas agudas que não são tocadas."
+      },
+      {
+       "pt-BR": "Para as graves, use a palma da mão direita como \"tampa\"."
+      }
+     ]
+    },
+    {
+     "label": {
+      "pt-BR": "Parada seca (stop)"
+     },
+     "text": {
+      "pt-BR": "É o corte de hardcore: a mão esquerda alivia a pressão sem tirar os dedos das cordas e, no mesmo instante, a palma direita cai sobre elas. Sem sustain, sem ruído."
+     },
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "troca-rapida-entre-posicoes",
+   "n": 5,
+   "title": {
+    "pt-BR": "Troca rápida entre posições"
+   },
+   "sections": [
+    {
+     "label": {
+      "pt-BR": "O que é"
+     },
+     "text": {
+      "pt-BR": "Mudar de power chord ou de casa sem perder o tempo da música."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Por que importa"
+     },
+     "text": {
+      "pt-BR": "Uma troca atrasada é uma batida perdida, e você também está cantando, então não dá para olhar a mão."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Erros comuns"
+     },
+     "text": {
+      "pt-BR": "Olhar para o braço, levantar os dedos muito alto, trocar em cima do tempo (tarde demais)."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Como corrigir"
+     },
+     "text": {
+      "pt-BR": ""
+     },
+     "items": [
+      {
+       "pt-BR": "Mova a forma como um bloco, com os dedos rentes às cordas."
+      },
+      {
+       "pt-BR": "Prepare a troca no \"e\" do tempo anterior, antes do acorde de chegada."
+      },
+      {
+       "pt-BR": "Treine sem palheta (só a mão esquerda no clique) e só depois com palm mute."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dinamica",
+   "n": 6,
+   "title": {
+    "pt-BR": "Dinâmica"
+   },
+   "sections": [
+    {
+     "label": {
+      "pt-BR": "O que é"
+     },
+     "text": {
+      "pt-BR": "Variar a intensidade entre trechos, por exemplo verso mais contido e refrão com tudo."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Por que importa"
+     },
+     "text": {
+      "pt-BR": "Contraste cria impacto, e os breakdowns das suas referências funcionam por causa do vazio antes do golpe."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Como controlar"
+     },
+     "text": {
+      "pt-BR": "Pela força da palhetada, pela profundidade da palheta e pelo ponto de contato do palm mute, sem mexer no botão de volume do amp."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Erros comuns"
+     },
+     "text": {
+      "pt-BR": "Tocar tudo no máximo, ou perder o controle quando a mão cansa e a música toda \"achata\"."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Como corrigir"
+     },
+     "text": {
+      "pt-BR": "Use 3 níveis (suave, médio, forte) e treine passar de um para outro em 1 compasso, depois na gravação confira se dá para ouvir os três."
+     },
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "encaixe-com-a-bateria-e-o-baixo",
+   "n": 7,
+   "title": {
+    "pt-BR": "Encaixe com a bateria e o baixo"
+   },
+   "sections": [
+    {
+     "label": {
+      "pt-BR": "O que é"
+     },
+     "text": {
+      "pt-BR": "Alinhar suas palhetadas com o bumbo e a caixa, sem correr nem arrastar."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Por que importa"
+     },
+     "text": {
+      "pt-BR": "Você é a cola da banda: se a guitarra base corre no refrão, o grupo inteiro soa solto."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Erros comuns"
+     },
+     "text": {
+      "pt-BR": "Ouvir só a si mesmo, acelerar nos trechos fortes e tocar \"na frente\" por ansiedade."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Como corrigir"
+     },
+     "text": {
+      "pt-BR": "Ouça o bumbo e procure a batida em que ele cai junto com o seu downstroke. Os exercícios com bateria de apoio e o teste da forma de onda (Ciclo 2) servem exatamente para isso."
+     },
+     "items": []
+    }
+   ]
+  }
+ ],
+ "weeks": [
+  {
+   "n": 1,
+   "cycle": 1,
+   "title": {
+    "pt-BR": "Diagnóstico e tempo",
+    "en": "Diagnosis and tempo"
+   },
+   "pillars": [
+    {
+     "pillar": "right",
+     "label": {
+      "pt-BR": "Tempo e mão direita"
+     },
+     "text": {
+      "pt-BR": "Subdivisões em corda solta (semínima, colcheia, semicolcheia) a 70 BPM, 5 min cada. Batida ↓ ↓↑ ↑↓↑ em acorde aberto, de 70 a 90 BPM. Postura e ergonomia da mão direita."
+     }
+    },
+    {
+     "pillar": "left",
+     "label": {
+      "pt-BR": "Acordes"
+     },
+     "text": {
+      "pt-BR": "Formas do power chord e dos acordes abertos Em, Am, C, G, D e A, nota por nota (cada corda soa? algo soa a mais?)."
+     }
+    },
+    {
+     "pillar": "ear",
+     "label": {
+      "pt-BR": "Ouvido"
+     },
+     "text": {
+      "pt-BR": "Afine a guitarra de ouvido uma vez e confira com o afinador."
+     }
+    },
+    {
+     "pillar": "voice",
+     "label": {
+      "pt-BR": "Voz"
+     },
+     "text": {
+      "pt-BR": "Respiração com \"ssss\"; descobrir a extensão confortável (nota mais grave e mais aguda) e anotar; ler uma letra no ritmo, uma sílaba por batida."
+     }
+    },
+    {
+     "pillar": "stage",
+     "label": {
+      "pt-BR": "Coordenação e repertório"
+     },
+     "text": {
+      "pt-BR": "Níveis 0 e 1 da escada com loop de batida a 90 BPM. Crie no app a ficha de cada música do set, medindo o BPM de cada uma por tap tempo no ensaio."
+     }
+    }
+   ],
+   "extras": [],
+   "milestone": {
+    "pt-BR": "Batida estável por 3 min a 90 BPM; fichas completas com BPM; gravar o ensaio e preencher o checklist (linha de base).",
+    "en": "Steady strumming for 3 min at 90 BPM; complete song cards with BPM; record rehearsal and fill in the checklist (baseline)."
+   },
+   "shortMilestone": {
+    "pt-BR": "Batida estável por 3 min a 90 BPM; fichas com BPM",
+    "en": "Steady strumming for 3 min at 90 BPM; song cards with BPM"
+   }
+  },
+  {
+   "n": 2,
+   "cycle": 1,
+   "title": {
+    "pt-BR": "Mão direita e troca básica",
+    "en": "Right hand and basic changes"
+   },
+   "pillars": [
+    {
+     "pillar": "right",
+     "label": {
+      "pt-BR": "Tempo e mão direita"
+     },
+     "text": {
+      "pt-BR": "Downpicking com pulso solto, em ciclos de 1 min e 30 s de pausa, de 100 a 125 BPM. Palhetada alternada contínua (mão-motor) a 100 BPM. Ghost strums na batida. No dia da mão direita, 5 min do gradiente de palm mute."
+     }
+    },
+    {
+     "pillar": "left",
+     "label": {
+      "pt-BR": "Acordes"
+     },
+     "text": {
+      "pt-BR": "Trocas Em–Am e C–G, uma por compasso, de 70 a 90 BPM, preparando a troca no \"e\" anterior. Power chords A5, D5 e E5."
+     }
+    },
+    {
+     "pillar": "ear",
+     "label": {
+      "pt-BR": "Ouvido"
+     },
+     "text": {
+      "pt-BR": "Reconhecer acorde maior e menor (5 min)."
+     }
+    },
+    {
+     "pillar": "voice",
+     "label": {
+      "pt-BR": "Voz"
+     },
+     "text": {
+      "pt-BR": "Apoio com \"ts\" pulsado; cantar 5 notas com o afinador e conferir; ler a letra com as consoantes no tempo."
+     }
+    },
+    {
+     "pillar": "stage",
+     "label": {
+      "pt-BR": "Coordenação e repertório"
+     },
+     "text": {
+      "pt-BR": "Nível 2 (letra real falada a 70%) em uma música. Método de 4 passos na música 1 (passos 1 e 2)."
+     }
+    }
+   ],
+   "extras": [],
+   "milestone": {
+    "pt-BR": "Troca Em–Am–C–G a cada compasso a 90 BPM sem ruído; downpicking em colcheias a 125 BPM por 1 min com pulso solto e sem dor.",
+    "en": "Em–Am–C–G change every bar at 90 BPM with no noise; downpicking in eighth notes at 125 BPM for 1 min with a loose wrist and no pain."
+   },
+   "shortMilestone": {
+    "pt-BR": "Troca Em–Am–C–G a 90 BPM; downpicking a 125 BPM",
+    "en": "Em–Am–C–G changes at 90 BPM; downpicking at 125 BPM"
+   }
+  },
+  {
+   "n": 3,
+   "cycle": 1,
+   "title": {
+    "pt-BR": "Limpeza e dinâmica",
+    "en": "Cleanliness and dynamics"
+   },
+   "pillars": [
+    {
+     "pillar": "right",
+     "label": {
+      "pt-BR": "Tempo e mão direita"
+     },
+     "text": {
+      "pt-BR": "Dinâmica em 3 níveis (suave, médio, forte), passando de um a outro em 1 compasso. Batida por 3 min com click só nos tempos 2 e 4."
+     }
+    },
+    {
+     "pillar": "left",
+     "label": {
+      "pt-BR": "Acordes"
+     },
+     "text": {
+      "pt-BR": "Paradas secas (1 compasso toca e 1 compasso fica em silêncio absoluto, a 100 BPM). Pestana nas formas de F e Bm, 1 min com 30 s de pausa. Trocas a 100 BPM."
+     }
+    },
+    {
+     "pillar": "ear",
+     "label": {
+      "pt-BR": "Ouvido"
+     },
+     "text": {
+      "pt-BR": "Tirar de ouvido 4 compassos de uma música do set a 70% do andamento."
+     }
+    },
+    {
+     "pillar": "voice",
+     "label": {
+      "pt-BR": "Voz"
+     },
+     "text": {
+      "pt-BR": "Vogais abertas com apoio; marcar na ficha o tom de cada música e se cabe na sua voz; dinâmica vocal em 3 intensidades."
+     }
+    },
+    {
+     "pillar": "stage",
+     "label": {
+      "pt-BR": "Coordenação e repertório"
+     },
+     "text": {
+      "pt-BR": "Nível 3 (cantada, 70% do andamento) em uma música. Mapa da letra de 2 músicas."
+     }
+    }
+   ],
+   "extras": [],
+   "milestone": {
+    "pt-BR": "5 paradas secas seguidas sem ruído; 3 níveis de dinâmica audíveis na gravação; pestana de F limpa em 4 de 5 tentativas.",
+    "en": "5 dead stops in a row with no noise; 3 dynamic levels audible in the recording; F barre clean in 4 of 5 tries."
+   },
+   "shortMilestone": {
+    "pt-BR": "5 paradas secas seguidas; pestana de F limpa",
+    "en": "5 dead stops in a row; clean F barre chord"
+   }
+  },
+  {
+   "n": 4,
+   "cycle": 1,
+   "title": {
+    "pt-BR": "Teste do Ciclo 1",
+    "en": "Cycle 1 test"
+   },
+   "intro": {
+    "pt-BR": "Revise o que cada pilar trabalhou, dê um foco extra ao que falhou nos marcos anteriores e grave o teste no sábado."
+   },
+   "pillars": [],
+   "extras": [],
+   "criteria": [
+    {
+     "pt-BR": "4 acordes abertos trocados a cada compasso a 100 BPM sem ruído."
+    },
+    {
+     "pt-BR": "Batida estável por 3 min a 100 BPM."
+    },
+    {
+     "pt-BR": "Uma música inteira, cantada e tocada, a 80% do andamento, sem parar (nível 3)."
+    },
+    {
+     "pt-BR": "Extensão da voz e tom das músicas do set anotados nas fichas."
+    },
+    {
+     "pt-BR": "Nenhuma rouquidão persistente nas 4 semanas."
+    },
+    {
+     "pt-BR": "Checklist do sábado comparado com o da Semana 1."
+    }
+   ],
+   "criteriaTitle": {
+    "pt-BR": "Critério para fechar o Ciclo 1 (precisa cumprir tudo)"
+   },
+   "shortMilestone": {
+    "pt-BR": "Teste do Ciclo 1",
+    "en": "Cycle 1 test"
+   }
+  },
+  {
+   "n": 5,
+   "cycle": 2,
+   "title": {
+    "pt-BR": "Acordes com cor e arpejos",
+    "en": "Color chords and arpeggios"
+   },
+   "pillars": [
+    {
+     "pillar": "right",
+     "label": {
+      "pt-BR": "Tempo e mão direita"
+     },
+     "text": {
+      "pt-BR": "Arpejo com palheta em acordes abertos, no timbre limpo, de 60 a 90 BPM. Semicolcheias alternadas de 60 a 80 BPM."
+     }
+    },
+    {
+     "pillar": "left",
+     "label": {
+      "pt-BR": "Acordes"
+     },
+     "text": {
+      "pt-BR": "Acordes com cor (Asus2, Dsus4, Cadd9, Em7) usados em progressões que você já toca. Trocas entre pestana e acorde aberto."
+     }
+    },
+    {
+     "pillar": "ear",
+     "label": {
+      "pt-BR": "Ouvido"
+     },
+     "text": {
+      "pt-BR": "Campo harmônico: tocar a progressão I–V–vi–IV em 2 tons diferentes."
+     }
+    },
+    {
+     "pillar": "voice",
+     "label": {
+      "pt-BR": "Voz"
+     },
+     "text": {
+      "pt-BR": "Afinação em melodia sustentada (trechos das suas músicas mais melódicas) sobre uma nota de referência; frases longas com apoio."
+     }
+    },
+    {
+     "pillar": "stage",
+     "label": {
+      "pt-BR": "Coordenação e repertório"
+     },
+     "text": {
+      "pt-BR": "Dissociação 1 e 2 (voz nos tempos e nos tempos 2 e 4) com a batida. Passos 1 e 2 do método nas músicas 3 e 4."
+     }
+    }
+   ],
+   "extras": [],
+   "milestone": {
+    "pt-BR": "Arpejo de 4 acordes limpo a 80 BPM por 2 min; dissociação 2 limpa em 3 passadas a 100 BPM."
+   },
+   "shortMilestone": {
+    "pt-BR": "Arpejo de 4 acordes a 80 BPM; dissociação 2",
+    "en": "4-chord arpeggio at 80 BPM; dissociation 2"
+   }
+  },
+  {
+   "n": 6,
+   "cycle": 2,
+   "title": {
+    "pt-BR": "Ritmo avançado e mudança de andamento",
+    "en": "Advanced rhythm and tempo changes"
+   },
+   "pillars": [
+    {
+     "pillar": "right",
+     "label": {
+      "pt-BR": "Tempo e mão direita"
+     },
+     "text": {
+      "pt-BR": "Síncopa e contratempo na batida; galope (colcheia e duas semicolcheias) de 90 a 110 BPM; mudança de andamento com 2 BPMs no metrônomo."
+     }
+    },
+    {
+     "pillar": "left",
+     "label": {
+      "pt-BR": "Acordes"
+     },
+     "text": {
+      "pt-BR": "Ligados (hammer-on, pull-off e slide) em riffs de groove; trocas de power chords a cada 2 tempos, de 90 a 130 BPM."
+     }
+    },
+    {
+     "pillar": "ear",
+     "label": {
+      "pt-BR": "Ouvido"
+     },
+     "text": {
+      "pt-BR": "Tirar de ouvido um riff de 4 compassos de uma música do set."
+     }
+    },
+    {
+     "pillar": "voice",
+     "label": {
+      "pt-BR": "Voz"
+     },
+     "text": {
+      "pt-BR": "Backing vocal e segunda voz simples; variar a intensidade na mesma frase (falada, cantada, forte). Se você usa grito, limite o grito pleno a 2 min por sessão."
+     }
+    },
+    {
+     "pillar": "stage",
+     "label": {
+      "pt-BR": "Coordenação e repertório"
+     },
+     "text": {
+      "pt-BR": "Dissociação 3 a 5 (contratempo, antecipada, semicolcheias) de 80 a 110 BPM. Nível 4 em 2 músicas a 90%."
+     }
+    }
+   ],
+   "extras": [],
+   "milestone": {
+    "pt-BR": "Virada de andamento limpa em 3 de 3 tentativas; troca a cada 2 tempos a 130 BPM sem ruído; dissociação 5 limpa a 110 BPM."
+   },
+   "shortMilestone": {
+    "pt-BR": "Virada de andamento limpa; dissociação 5",
+    "en": "Clean tempo shift; dissociation 5"
+   }
+  },
+  {
+   "n": 7,
+   "cycle": 2,
+   "title": {
+    "pt-BR": "Encaixe com a cozinha",
+    "en": "Locking in with the rhythm section"
+   },
+   "pillars": [
+    {
+     "pillar": "right",
+     "label": {
+      "pt-BR": "Tempo e mão direita"
+     },
+     "text": {
+      "pt-BR": "Bateria de apoio: 4 min de uma colcheia por tempo em cima do bumbo, 3 min de colcheias contínuas ouvindo bumbo e caixa, 3 min de breaks junto com a bateria. Metrônomo só no tempo 1 e depois só com a bateria."
+     }
+    },
+    {
+     "pillar": "left",
+     "label": {
+      "pt-BR": "Acordes"
+     },
+     "text": {
+      "pt-BR": "Paradas secas cortando junto com a caixa."
+     }
+    },
+    {
+     "pillar": "ear",
+     "label": {
+      "pt-BR": "Ouvido"
+     },
+     "text": {
+      "pt-BR": "Afinar de ouvido e conferir se o tom das músicas ainda cabe na voz."
+     }
+    },
+    {
+     "pillar": "voice",
+     "label": {
+      "pt-BR": "Voz"
+     },
+     "text": {
+      "pt-BR": "Voz em cima da bateria de apoio; resistência curta (2 músicas seguidas)."
+     }
+    },
+    {
+     "pillar": "stage",
+     "label": {
+      "pt-BR": "Coordenação e repertório"
+     },
+     "text": {
+      "pt-BR": "Nível 4 com bateria de apoio em 3 músicas, de 90% a 100%. Grave uma música inteira, abra no Audacity (programa gratuito), dê zoom em 2 refrões e conte quantos dos 10 primeiros ataques coincidem com o bumbo. No sábado, peça ao baterista e ao baixista um feedback direto: a guitarra está grudando no bumbo ou está à frente?"
+     }
+    }
+   ],
+   "extras": [],
+   "milestone": {
+    "pt-BR": "8 em 10 ataques coincidindo com o bumbo na forma de onda; 3 músicas com bateria de apoio sem parar."
+   },
+   "shortMilestone": {
+    "pt-BR": "8 em 10 ataques com o bumbo",
+    "en": "8 of 10 attacks on the kick"
+   }
+  },
+  {
+   "n": 8,
+   "cycle": 2,
+   "title": {
+    "pt-BR": "Teste do Ciclo 2",
+    "en": "Cycle 2 test"
+   },
+   "intro": {
+    "pt-BR": "Revise os pontos fracos dos marcos anteriores e grave o teste no sábado: 3 músicas inteiras e uma troca de timbre (limpo para crunch) entre duas delas, sem perder o tempo."
+   },
+   "pillars": [],
+   "extras": [],
+   "criteria": [
+    {
+     "pt-BR": "Arpejo de 4 acordes limpo a 80 BPM por 2 min."
+    },
+    {
+     "pt-BR": "Virada de andamento limpa em 3 de 3 tentativas."
+    },
+    {
+     "pt-BR": "Dissociação 3 a 5 limpa a 110 BPM."
+    },
+    {
+     "pt-BR": "8 em 10 ataques da guitarra coincidindo com o bumbo na gravação com bateria de apoio."
+    },
+    {
+     "pt-BR": "3 músicas completas, voz e guitarra, a 100% do andamento, sem parar."
+    },
+    {
+     "pt-BR": "Troca de timbre sem perder o tempo."
+    },
+    {
+     "pt-BR": "Voz saudável, sem rouquidão persistente."
+    }
+   ],
+   "criteriaTitle": {
+    "pt-BR": "Critério para fechar o Ciclo 2 (precisa cumprir tudo)"
+   },
+   "shortMilestone": {
+    "pt-BR": "Teste do Ciclo 2",
+    "en": "Cycle 2 test"
+   }
+  },
+  {
+   "n": 9,
+   "cycle": 3,
+   "title": {
+    "pt-BR": "Resistência de 15 minutos",
+    "en": "15-minute endurance"
+   },
+   "pillars": [],
+   "extras": [
+    {
+     "label": {
+      "pt-BR": "Bloco de set (35 min)"
+     },
+     "text": {
+      "pt-BR": "Uma rodada de 5 músicas seguidas (15 min), 3 min de pausa com água, e uma segunda rodada com a ordem trocada (15 min). Entre as músicas, 15 a 20 segundos, como no palco."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Trabalho extra"
+     },
+     "text": {
+      "pt-BR": "Marque na gravação onde a pegada cai e onde faltou fôlego, e use a manutenção técnica do dia seguinte para consertar aquele ponto."
+     },
+     "items": []
+    }
+   ],
+   "goal": {
+    "pt-BR": "5 músicas seguidas (cerca de 15 min) no nível 5, sem parar. O palm mute do último minuto precisa estar tão uniforme quanto o do primeiro."
+   },
+   "criteria": [
+    {
+     "pt-BR": "A rodada de 15 min completa em pelo menos 3 de 4 tentativas; na gravação, o palm mute do fim está igual ao do começo; sem rouquidão que dure mais de 1 hora depois da sessão."
+    }
+   ],
+   "criteriaTitle": {
+    "pt-BR": "Critério para avançar"
+   },
+   "shortMilestone": {
+    "pt-BR": "5 músicas seguidas sem parar",
+    "en": "5 songs in a row without stopping"
+   }
+  },
+  {
+   "n": 10,
+   "cycle": 3,
+   "title": {
+    "pt-BR": "Resistência de 25 minutos",
+    "en": "25-minute endurance"
+   },
+   "pillars": [],
+   "extras": [
+    {
+     "label": {
+      "pt-BR": "Bloco de set (40 min)"
+     },
+     "text": {
+      "pt-BR": "Uma rodada de 8 músicas (25 min), 5 min de pausa e depois as 3 músicas mais difíceis outra vez (10 min)."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Para definir a ordem do set"
+     },
+     "text": {
+      "pt-BR": "Abra com uma música forte e segura, coloque as mais difíceis no meio (você já está aquecido, mas ainda não está cansado) e deixe uma música de impacto para fechar."
+     },
+     "items": []
+    },
+    {
+     "label": {
+      "pt-BR": "Treino de palco"
+     },
+     "text": {
+      "pt-BR": "Pratique 10 a 15 segundos de fala entre as músicas sem forçar a voz, afinar rapidamente e trocar timbre ou pedal se precisar."
+     },
+     "items": []
+    }
+   ],
+   "goal": {
+    "pt-BR": "8 músicas seguidas (cerca de 25 min), pausas de 20 a 30 segundos entre elas. Ordem do set definida com a banda."
+   },
+   "criteria": [
+    {
+     "pt-BR": "8 músicas sem parar; diferença de andamento entre o primeiro e o último refrão da rodada menor que 5 BPM (confira com um app de tap tempo); ordem do set fechada."
+    }
+   ],
+   "criteriaTitle": {
+    "pt-BR": "Critério para avançar"
+   },
+   "shortMilestone": {
+    "pt-BR": "8 músicas seguidas sem parar",
+    "en": "8 songs in a row without stopping"
+   }
+  },
+  {
+   "n": 11,
+   "cycle": 3,
+   "title": {
+    "pt-BR": "Simulação de show 1",
+    "en": "Show simulation 1"
+   },
+   "pillars": [],
+   "extras": [
+    {
+     "label": {
+      "pt-BR": "Plano da semana"
+     },
+     "text": {
+      "pt-BR": ""
+     },
+     "items": [
+      {
+       "pt-BR": "Segunda: 2 rodadas de 15 min (músicas 1 a 5 e músicas 6 a 10, por exemplo)."
+      },
+      {
+       "pt-BR": "Terça e quarta: metade do set em cada dia, com pausas curtas."
+      },
+      {
+       "pt-BR": "Quinta: sem voz plena. Aquecimento, manutenção técnica e treino de transições entre músicas."
+      },
+      {
+       "pt-BR": "Sexta: leve, 45 minutos. Conserte os pontos de queda."
+      },
+      {
+       "pt-BR": "Sábado: simulação de show 1 (procedimento na seção abaixo), com a banda se possível, ou com bateria de apoio."
+      }
+     ]
+    }
+   ],
+   "goal": {
+    "pt-BR": "Set completo de 40 minutos ou mais, com cronômetro, sem parar, gravado em vídeo. Checklist com pelo menos 32 dos 45 pontos (70%)."
+   },
+   "criteria": [
+    {
+     "pt-BR": "Concluiu o set sem parar; checklist com 32 pontos ou mais; os 3 principais pontos de queda anotados e atribuídos a um exercício da semana seguinte."
+    }
+   ],
+   "criteriaTitle": {
+    "pt-BR": "Critério para avançar"
+   },
+   "shortMilestone": {
+    "pt-BR": "Simulação 1 (32 de 45)",
+    "en": "Simulation 1 (32 of 45)"
+   }
+  },
+  {
+   "n": 12,
+   "cycle": 3,
+   "title": {
+    "pt-BR": "Simulação de show 2 e polimento",
+    "en": "Show simulation 2 and polish"
+   },
+   "pillars": [],
+   "extras": [
+    {
+     "label": {
+      "pt-BR": "Plano da semana"
+     },
+     "text": {
+      "pt-BR": ""
+     },
+     "items": [
+      {
+       "pt-BR": "Segunda e terça: reforce os 3 pontos de queda da Simulação 1, em ciclos curtos com metrônomo e depois com bateria de apoio."
+      },
+      {
+       "pt-BR": "Quarta: simulação de show 2, com volume de show, tampão e cronômetro."
+      },
+      {
+       "pt-BR": "Quinta e sexta: revisão leve de 30 minutos, com aquecimento, palm mute e trocas, sem grito pleno."
+      },
+      {
+       "pt-BR": "Sábado: ensaio normal com a banda e ritual de revisão final."
+      },
+      {
+       "pt-BR": "Domingo: descanso total."
+      }
+     ]
+    }
+   ],
+   "goal": {
+    "pt-BR": "Set completo com pelo menos 36 dos 45 pontos (80%). Os 2 últimos dias de estudo só com revisão leve."
+   },
+   "criteria": [
+    {
+     "pt-BR": "Set completo de 40+ min, sem parar, com checklist de 36 pontos ou mais."
+    },
+    {
+     "pt-BR": "Palm mute do último minuto do set tão uniforme quanto o do primeiro."
+    },
+    {
+     "pt-BR": "Todas as músicas novas no nível 5."
+    },
+    {
+     "pt-BR": "Andamento da música mais rápida do set tocado limpo por 2 min."
+    },
+    {
+     "pt-BR": "Voz saudável, sem rouquidão persistente."
+    }
+   ],
+   "criteriaTitle": {
+    "pt-BR": "Critério final (formatura do plano)"
+   },
+   "shortMilestone": {
+    "pt-BR": "Simulação 2 (36 de 45)",
+    "en": "Simulation 2 (36 of 45)"
+   }
+  }
+ ],
+ "cycleIntros": {
+  "1": {
+   "pt-BR": "Neste ciclo você constrói o relógio interno, a batida estável, as trocas limpas e o fôlego, com cerca de 70% do estudo de guitarra no timbre lupa (limpo ou crunch leve). O palm mute entra só como cerca de 10 minutos por semana, no dia de mão direita. Cada semana lista o foco por pilar; a rotação semanal decide em que dia cada item entra. Se um marco falhar, na semana seguinte repita só o que falhou junto com a pauta nova."
+  },
+  "2": {
+   "pt-BR": "Entram acordes com cor, arpejos, mudanças de andamento, dissociação rítmica e o encaixe com a bateria. O estudo divide 50% no timbre lupa e 50% no de banda. As partes de palm mute e downpicking continuam como manutenção (cerca de 10 min por semana), com o andamento ajustado às suas músicas rápidas."
+  },
+  "3": {
+   "pt-BR": "A técnica já está construída; agora você treina aguentar. O estudo passa a 30% no timbre lupa e 70% no timbre de banda, e o centro da sessão vira o bloco de set. Nesta fase o formato diário muda um pouco:"
+  }
+ },
+ "thematicCycles": [
+  {
+   "id": 4,
+   "theme": {
+    "pt-BR": "Ritmo e groove avançado",
+    "en": "Advanced rhythm and groove"
+   },
+   "content": {
+    "pt-BR": "Síncopas e tercinas, shuffle, tocar junto de músicas de referência e encaixe com bateria em andamentos variados",
+    "en": "Syncopation and triplets, shuffle, playing along with reference songs and locking in with drums at varied tempos"
+   }
+  },
+  {
+   "id": 5,
+   "theme": {
+    "pt-BR": "Acordes e harmonia",
+    "en": "Chords and harmony"
+   },
+   "content": {
+    "pt-BR": "Pestanas pelo braço todo, acordes com 7ª e com cor, campo harmônico, capo e transposição",
+    "en": "Barre chords across the whole neck, 7th and color chords, harmonized scale, capo and transposition"
+   }
+  },
+  {
+   "id": 6,
+   "theme": {
+    "pt-BR": "Voz",
+    "en": "Voice"
+   },
+   "content": {
+    "pt-BR": "Extensão, falsete e segunda voz, grito seguro com um professor, dinâmica vocal",
+    "en": "Range, falsetto and harmony vocals, safe screaming with a teacher, vocal dynamics"
+   }
+  },
+  {
+   "id": 7,
+   "theme": {
+    "pt-BR": "Ouvido",
+    "en": "Ear"
+   },
+   "content": {
+    "pt-BR": "Tirar músicas inteiras de ouvido, intervalos, afinar de ouvido, uma música nova por mês só de ouvido",
+    "en": "Learning whole songs by ear, intervals, tuning by ear, one new song a month by ear only"
+   }
+  },
+  {
+   "id": 8,
+   "theme": {
+    "pt-BR": "Velocidade e resistência",
+    "en": "Speed and endurance"
+   },
+   "content": {
+    "pt-BR": "Downpicking, alternada em semicolcheias, palm mute e rodadas de set mais longas",
+    "en": "Downpicking, sixteenth-note alternate picking, palm mute and longer set rounds"
+   }
+  },
+  {
+   "id": 9,
+   "theme": {
+    "pt-BR": "Criação e arranjo",
+    "en": "Writing and arranging"
+   },
+   "content": {
+    "pt-BR": "Criar riffs e progressões, escrever letra e melodia, levar uma ideia por mês para o ensaio",
+    "en": "Writing riffs and progressions, lyrics and melody, bringing one idea a month to rehearsal"
+   }
+  }
+ ],
+ "levels": [
+  {
+   "pillar": "tempo",
+   "levels": [
+    {
+     "pt-BR": "Colcheias estáveis por 2 min com click só no tempo 1 a 100 BPM"
+    },
+    {
+     "pt-BR": "Click só no tempo 1 a 160 BPM e virada de andamento limpa"
+    },
+    {
+     "pt-BR": "5 min com click só no tempo 1, dinâmica controlada e escolha consciente de tocar à frente ou no centro do click"
+    }
+   ]
+  },
+  {
+   "pillar": "right",
+   "levels": [
+    {
+     "pt-BR": "Batida por 3 min a 100 BPM; downpicking de colcheias a 140 BPM por 1 min"
+    },
+    {
+     "pt-BR": "Batida com ghost strums e dinâmica por 3 min a 120 BPM; downpicking a 165 BPM por 2 min; semicolcheias alternadas a 100 BPM"
+    },
+    {
+     "pt-BR": "Downpicking a 190 BPM por 2 min; semicolcheias alternadas a 120 BPM; arpejo e batida alternados sem parar"
+    }
+   ]
+  },
+  {
+   "pillar": "left",
+   "levels": [
+    {
+     "pt-BR": "4 acordes abertos, um por compasso, a 90 BPM; power chords a 120 BPM"
+    },
+    {
+     "pt-BR": "Pestanas de F e Bm numa progressão a 100 BPM; troca de power chords a cada 2 tempos a 130 BPM"
+    },
+    {
+     "pt-BR": "Acordes com cor e ligados fluídos numa música inteira, sem olhar a mão"
+    }
+   ]
+  },
+  {
+   "pillar": "ear",
+   "levels": [
+    {
+     "pt-BR": "Afinar de ouvido em até 2 min; distinguir maior e menor"
+    },
+    {
+     "pt-BR": "Tirar uma progressão de 4 acordes em 15 min; transpor uma música com capo"
+    },
+    {
+     "pt-BR": "Tirar de ouvido uma música simples inteira numa sessão e transpor de cabeça"
+    }
+   ]
+  },
+  {
+   "pillar": "voice",
+   "levels": [
+    {
+     "pt-BR": "Cantar uma música inteira afinado; sustentar uma nota por 10 s estável"
+    },
+    {
+     "pt-BR": "Extensão confortável de pelo menos 1,5 oitava; uma música de 5 min com voz estável"
+    },
+    {
+     "pt-BR": "Segunda voz segura sobre a melodia; set de 45 min sem rouquidão persistente"
+    }
+   ]
+  },
+  {
+   "pillar": "stage",
+   "levels": [
+    {
+     "pt-BR": "Nível 3 da escada em 3 músicas"
+    },
+    {
+     "pt-BR": "Nível 5 em 3 músicas com bateria de apoio"
+    },
+    {
+     "pt-BR": "Set completo sem parar, checklist com 36 de 45 pontos ou mais"
+    }
+   ]
+  }
+ ],
+ "quarterlyRitual": [
+  {
+   "pt-BR": "Grave um vídeo de teste dos 6 pilares, sempre com o mesmo roteiro.",
+   "en": "Record a test video of the 6 pillars, always with the same script."
+  },
+  {
+   "pt-BR": "Preencha a tabela de níveis e marque o que subiu.",
+   "en": "Fill in the levels table and mark what went up."
+  },
+  {
+   "pt-BR": "Escolha 1 pilar de ênfase para o próximo trimestre e 1 técnica nova para aprender.",
+   "en": "Choose 1 emphasis pillar for the next quarter and 1 new technique to learn."
+  },
+  {
+   "pt-BR": "Aprenda uma música fora do seu estilo por mês, de ritmo ou sonoridade diferentes das que você já toca, para ampliar o repertório.",
+   "en": "Learn one song outside your style each month, with a different rhythm or sound from what you already play, to widen the repertoire."
+  },
+  {
+   "pt-BR": "Faça 1 aula por trimestre com um professor de guitarra e outra com um de canto: um olhar de fora pega vícios que você não ouve.",
+   "en": "Take 1 lesson per quarter with a guitar teacher and another with a singing teacher: an outside eye catches habits you cannot hear."
+  }
+ ],
+ "review": {
+  "items": [
+   {
+    "id": "r1",
+    "name": {
+     "pt-BR": "Afinação da voz",
+     "en": "Vocal pitch"
+    },
+    "observe": {
+     "pt-BR": "Entra e termina no tom? Escorrega no fim das frases?",
+     "en": "Do you start and end on pitch? Do you slide at the end of phrases?"
+    }
+   },
+   {
+    "id": "r2",
+    "name": {
+     "pt-BR": "Afinação da guitarra",
+     "en": "Guitar tuning"
+    },
+    "observe": {
+     "pt-BR": "Está igual no começo e no fim do ensaio?",
+     "en": "Is it the same at the start and at the end of rehearsal?"
+    }
+   },
+   {
+    "id": "r3",
+    "name": {
+     "pt-BR": "Timing e encaixe",
+     "en": "Timing and lock-in"
+    },
+    "observe": {
+     "pt-BR": "Acelera, arrasta ou fica à frente do bumbo?",
+     "en": "Do you rush, drag or sit ahead of the kick?"
+    }
+   },
+   {
+    "id": "r4",
+    "name": {
+     "pt-BR": "Fôlego",
+     "en": "Breath"
+    },
+    "observe": {
+     "pt-BR": "Em que música e em que frase faltou ar?",
+     "en": "In which song and phrase did you run out of air?"
+    }
+   },
+   {
+    "id": "r5",
+    "name": {
+     "pt-BR": "Consistência da mão direita",
+     "en": "Right-hand consistency"
+    },
+    "observe": {
+     "pt-BR": "Palm mute e volume iguais do começo ao fim da música?",
+     "en": "Are palm mute and volume the same from start to end of the song?"
+    }
+   },
+   {
+    "id": "r6",
+    "name": {
+     "pt-BR": "Limpeza e silenciamento",
+     "en": "Cleanliness and muting"
+    },
+    "observe": {
+     "pt-BR": "Ruído de corda, paradas secas limpas?",
+     "en": "String noise, clean dead stops?"
+    }
+   },
+   {
+    "id": "r7",
+    "name": {
+     "pt-BR": "Trocas de posição",
+     "en": "Position changes"
+    },
+    "observe": {
+     "pt-BR": "Chegam no tempo certo, sem olhar a mão?",
+     "en": "Do they land on time without looking at the hand?"
+    }
+   },
+   {
+    "id": "r8",
+    "name": {
+     "pt-BR": "Dinâmica",
+     "en": "Dynamics"
+    },
+    "observe": {
+     "pt-BR": "Dá para ouvir o contraste entre verso e refrão?",
+     "en": "Can you hear the contrast between verse and chorus?"
+    }
+   },
+   {
+    "id": "r9",
+    "name": {
+     "pt-BR": "Coordenação voz e guitarra",
+     "en": "Voice and guitar coordination"
+    },
+    "observe": {
+     "pt-BR": "Perdeu alguma entrada ou o riff quando cantou?",
+     "en": "Did you lose an entrance or the riff while singing?"
+    }
+   }
+  ],
+  "scale": {
+   "min": 1,
+   "max": 5
+  },
+  "maxTotal": 45,
+  "thresholds": {
+   "sim1": 32,
+   "sim2": 36
+  },
+  "scaleHint": {
+   "pt-BR": "Dê 1 para \"muito instável\", 3 para \"oscila\" e 5 para \"firme do começo ao fim\".",
+   "en": "Give 1 for \"very unstable\", 3 for \"wobbles\" and 5 for \"solid from start to finish\"."
+  },
+  "priorities": {
+   "pt-BR": "Pegue os dois itens com menor nota e transforme cada um em um exercício do bloco 2 ou 3 da semana seguinte (por exemplo, nota baixa em fôlego vira 5 minutos de \"ssss\" pulsado; nota baixa em consistência vira mais ciclos de palm mute no limpo). Não escolha mais de 2: a lista longa vira lista de culpa.",
+   "en": "Take the two lowest-scoring items and turn each into an exercise in block 2 or 3 next week (for example, a low breath score becomes 5 minutes of pulsed \"ssss\"; a low consistency score becomes more clean palm-mute rounds). Never pick more than 2: a long list turns into a list of blame."
+  },
+  "how": {
+   "record": [
+    {
+     "pt-BR": "Áudio. Deixe o celular ou gravador a 2 ou 3 metros do amp, apontado para a banda, nunca colado no amp (satura e esconde o timbre). Grave o ensaio inteiro, ou pelo menos uma música do começo, uma do meio e uma do fim, para ver o efeito do cansaço."
+    },
+    {
+     "pt-BR": "Vídeo. Câmera fixa e com boa luz, mostrando tronco, mão direita e rosto. Dá para ver o pulso, o ombro, a respiração e quando você olha para o braço."
+    },
+    {
+     "pt-BR": "Mesmo local, mesmo ângulo. Para a comparação entre semanas valer, mantenha a posição da câmera."
+    }
+   ],
+   "listen": [
+    {
+     "pt-BR": "Só o ritmo (fones). Ignore as notas e a letra. Escute guitarra, bumbo e baixo, e marque onde a guitarra acelera, arrasta ou perde o bumbo."
+    },
+    {
+     "pt-BR": "Só a voz. Ouça entrada, afinação, final das frases e onde falta fôlego."
+    },
+    {
+     "pt-BR": "Vídeo sem som. Observe a mão direita, o ombro, a respiração e o rosto (cara de esforço aparece antes da rouquidão)."
+    }
+   ]
+  }
+ },
+ "simulation": {
+  "setup": [
+   {
+    "pt-BR": "Set impresso com a ordem das músicas e o BPM de cada uma, pelo menos 40 minutos."
+   },
+   {
+    "pt-BR": "Cronômetro visível, iniciado no primeiro acorde da primeira música."
+   },
+   {
+    "pt-BR": "Equipamento de show. Amp e pedais no mesmo ajuste do palco, volume de ensaio, tampão nos ouvidos."
+   },
+   {
+    "pt-BR": "Corpo de show. Toque em pé, com a correia na altura do palco e se mexendo como você se mexe no show. O cansaço do palco vem do corpo todo, não só das mãos."
+   },
+   {
+    "pt-BR": "Água ao alcance, como no palco."
+   },
+   {
+    "pt-BR": "Câmera em plano aberto para vídeo e um gravador de áudio a 2 ou 3 metros."
+   }
+  ],
+  "rules": [
+   {
+    "pt-BR": "Aquecimento completo antes, 15 minutos (7 de mãos e 8 de voz)."
+   },
+   {
+    "pt-BR": "Pausas reais entre as músicas, de 20 a 40 segundos, usadas para afinar, trocar pedal e falar algumas palavras com a plateia imaginária."
+   },
+   {
+    "pt-BR": "Erro não interrompe. Errou, segue. Perdeu a voz, volte no próximo refrão."
+   },
+   {
+    "pt-BR": "A única exceção é dor aguda na garganta ou perda súbita da voz: pare e descanse, e se persistir procure um otorrinolaringologista."
+   }
+  ],
+  "after": [
+   {
+    "pt-BR": "5 minutos de vibração de lábios leve e água."
+   },
+   {
+    "pt-BR": "Sem falar alto e sem gritar nas 24 horas seguintes."
+   },
+   {
+    "pt-BR": "Veja o vídeo no dia seguinte e pegue os 3 principais pontos de queda. Cada ponto vira um exercício da semana seguinte (ou, na Semana 12, dos dias de reforço)."
+   }
+  ],
+  "fields": [
+   {
+    "pt-BR": "Duração total (min)"
+   },
+   {
+    "pt-BR": "Músicas tocadas sem parar"
+   },
+   {
+    "pt-BR": "Número da música em que a pegada começou a cair"
+   },
+   {
+    "pt-BR": "Número da música em que a voz começou a cansar"
+   },
+   {
+    "pt-BR": "Palm mute do último minuto vs. o do primeiro (igual, pior ou muito pior)"
+   },
+   {
+    "pt-BR": "Rouquidão 1 hora depois (0 a 10)"
+   },
+   {
+    "pt-BR": "Checklist (de 45)"
+   }
+  ]
+ },
+ "songMethod": [
+  {
+   "pt-BR": "Mapear. Ouça 3 vezes e anote a estrutura (intro, verso, refrão, break, final) e o BPM real, medido com tap tempo."
+  },
+  {
+   "pt-BR": "Guitarra sozinha. Toque por partes a 70% do andamento e suba 5 BPM de cada vez pela regra do 3 de 3."
+  },
+  {
+   "pt-BR": "Voz entra. Primeiro a letra falada, depois cantada junto com a guitarra (níveis 2 e 3 da escada)."
+  },
+  {
+   "pt-BR": "Música inteira. De 85% a 100% do andamento (níveis 4 e 5), sem parar."
+  }
+ ],
+ "hardSpots": [
+  {
+   "type": {
+    "pt-BR": "Andamento alto"
+   },
+   "notice": {
+    "pt-BR": "A mão trava ou o palm mute muda de som"
+   },
+   "exercise": {
+    "pt-BR": "Isole 2 compassos, toque em loop a 70% e suba 5 em 5. Depois 4 compassos e depois a parte inteira, em ciclos de 1 min tocando e 30 s de pausa"
+   }
+  },
+  {
+   "type": {
+    "pt-BR": "Palm mute que varia"
+   },
+   "notice": {
+    "pt-BR": "Soa diferente em cada andamento"
+   },
+   "exercise": {
+    "pt-BR": "Gradiente de 5 níveis na corda solta no BPM da música. Depois o riff real no timbre limpo, comparado com a gravação"
+   }
+  },
+  {
+   "type": {
+    "pt-BR": "Mudança de padrão da mão (colcheias para galope, abafado para aberto)"
+   },
+   "notice": {
+    "pt-BR": "A voz se perde logo depois da mudança"
+   },
+   "exercise": {
+    "pt-BR": "Loop com 1 compasso antes e 1 depois da mudança, 8 repetições com voz falada; só depois cantada"
+   }
+  },
+  {
+   "type": {
+    "pt-BR": "Voz que entra antecipada ou sincopada"
+   },
+   "notice": {
+    "pt-BR": "Entra cedo ou tarde"
+   },
+   "exercise": {
+    "pt-BR": "Dissociação 4, seta no mapa da letra e contar \"e-4\" em voz baixa antes da entrada"
+   }
+  },
+  {
+   "type": {
+    "pt-BR": "Voz rápida (muitas sílabas por compasso)"
+   },
+   "notice": {
+    "pt-BR": "A dicção embola"
+   },
+   "exercise": {
+    "pt-BR": "Falar a letra no staccato (\"ta-ka\") na batida, depois a 70% e subir 5 em 5 antes de cantar"
+   }
+  },
+  {
+   "type": {
+    "pt-BR": "Troca rápida de acordes"
+   },
+   "notice": {
+    "pt-BR": "A troca chega atrasada"
+   },
+   "exercise": {
+    "pt-BR": "Troca sem palheta a 70% da música, preparar no \"e\" anterior, loop da troca a cada 2 tempos"
+   }
+  },
+  {
+   "type": {
+    "pt-BR": "Breaks e paradas"
+   },
+   "notice": {
+    "pt-BR": "Fica ruído depois do corte ou o corte sai fora do tempo"
+   },
+   "exercise": {
+    "pt-BR": "Parada seca no timbre limpo; depois com bateria de apoio, cortando junto com a caixa"
+   }
+  },
+  {
+   "type": {
+    "pt-BR": "Breakdown lento (meio tempo)"
+   },
+   "notice": {
+    "pt-BR": "Perde o peso: acelera ou fica frouxo"
+   },
+   "exercise": {
+    "pt-BR": "Colcheias de palm mute a 80 a 100 BPM com metrônomo só no tempo 1, mantendo a pegada firme; grave e confira se não correu"
+   }
+  },
+  {
+   "type": {
+    "pt-BR": "Falta de fôlego"
+   },
+   "notice": {
+    "pt-BR": "A voz cai no fim da frase"
+   },
+   "exercise": {
+    "pt-BR": "Mapa de respiração e \"ssss\" pulsado no ritmo da mão"
+   }
+  }
+ ],
+ "practiceRules": {
+  "interleaveMinutes": [
+   3,
+   5
+  ],
+  "microRestSeconds": [
+   10,
+   20
+  ],
+  "notes": [
+   {
+    "pt-BR": "Alternar exercícios ou trechos a cada 3 a 5 minutos dentro de cada bloco."
+   },
+   {
+    "pt-BR": "Pausa de 10 a 20 segundos entre séries de repetições limpas."
+   }
+  ]
+ }
+}
