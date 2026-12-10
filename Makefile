@@ -20,7 +20,7 @@ test-go:
 	go test -race ./...
 
 test-web:
-	cd web && npm run typecheck && npm test
+	cd web && npm ci && npm run typecheck && npm test
 
 run: build
 	PULSO_DATA=./data ./bin/pulso
