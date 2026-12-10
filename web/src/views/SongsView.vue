@@ -72,74 +72,94 @@ async function remove(id: string) {
 </script>
 
 <template>
-  <div class="row between">
-    <h1>{{ t('songs.title') }}</h1>
-    <button class="btn primary small" @click="openNew">+ {{ t('songs.add') }}</button>
-  </div>
-  <p v-if="songs.length" class="muted">{{ t('songs.summary', { n: songs.length, time: formatDuration(totalSeconds), stage: stageAvg.toFixed(1) }) }}</p>
-
-  <div class="stack">
-    <form v-if="editing === 'new'" class="card stack" @submit.prevent="save">
-      <h2>{{ t('songs.new') }}</h2>
-      <label class="field"><span>{{ t('songs.name') }}</span><input v-model="form.title" type="text" maxlength="120" required autofocus /></label>
-      <label class="field"><span>{{ t('songs.artist') }}</span><input v-model="form.artist" type="text" maxlength="120" /></label>
-      <div class="row">
-        <label class="field grow"><span>{{ t('songs.duration') }}</span><input v-model="form.duration" type="text" inputmode="numeric" placeholder="3:45" /></label>
-        <label class="field grow"><span>{{ t('songs.bpm') }}</span><input v-model.number="form.bpm" type="number" min="0" max="400" /></label>
-        <button type="button" class="btn" style="align-self: end" @click="tap">{{ t('metro.tap') }}</button>
+  <div class="page">
+    <header class="page-head">
+      <div>
+        <h1>{{ t('songs.title') }}</h1>
+        <p v-if="songs.length" class="muted small num">{{ t('songs.summary', { n: songs.length, time: formatDuration(totalSeconds), stage: stageAvg.toFixed(1) }) }}</p>
       </div>
-      <label class="field"><span>{{ t('songs.stageLabel') }}</span>
-        <select v-model.number="form.stage"><option v-for="n in 6" :key="n" :value="n - 1">{{ n - 1 }} · {{ t('songs.stage.' + (n - 1)) }}</option></select>
-      </label>
-      <label class="field"><span>{{ t('songs.notes') }}</span><textarea v-model="form.notes" maxlength="4000" /></label>
-      <p v-if="error" class="err" role="alert">{{ error }}</p>
-      <div class="row"><button class="btn primary" :disabled="saving">{{ t('common.save') }}</button><button type="button" class="btn" @click="editing = null">{{ t('common.cancel') }}</button></div>
-    </form>
+      <button class="btn primary" @click="openNew">+ {{ t('songs.add') }}</button>
+    </header>
 
-    <section v-if="!songs.length && editing !== 'new'" class="card stack">
-      <p>{{ t('songs.empty') }}</p>
-      <button class="btn primary" @click="openNew">{{ t('songs.addFirst') }}</button>
-    </section>
-
-    <section v-for="(s, i) in songs" :key="s.id" class="card">
-      <button class="row between" style="all: unset; cursor: pointer; width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 0.6rem" :aria-expanded="editing === s.id" @click="openEdit(s.id)">
-        <span>
-          <strong>{{ i + 1 }}. {{ s.title }}</strong><span v-if="s.artist" class="muted"> · {{ s.artist }}</span>
-          <br /><span class="muted small">{{ s.seconds ? formatDuration(s.seconds) : '–' }}<span v-if="s.bpm"> · {{ s.bpm }} BPM</span></span>
-        </span>
-        <span class="pill" :class="{ good: s.stage >= 4 }">{{ t('songs.stage.' + s.stage) }}</span>
-      </button>
-      <form v-if="editing === s.id" class="stack" style="margin-top: 0.8rem" @submit.prevent="save">
-        <label class="field"><span>{{ t('songs.name') }}</span><input v-model="form.title" type="text" maxlength="120" required /></label>
+    <div class="stack">
+      <form v-if="editing === 'new'" class="card accent stack" @submit.prevent="save">
+        <h2>{{ t('songs.new') }}</h2>
+        <label class="field"><span>{{ t('songs.name') }}</span><input v-model="form.title" type="text" maxlength="120" required autofocus /></label>
         <label class="field"><span>{{ t('songs.artist') }}</span><input v-model="form.artist" type="text" maxlength="120" /></label>
-        <div class="row">
-          <label class="field grow"><span>{{ t('songs.duration') }}</span><input v-model="form.duration" type="text" inputmode="numeric" placeholder="3:45" /></label>
-          <label class="field grow"><span>{{ t('songs.bpm') }}</span><input v-model.number="form.bpm" type="number" min="0" max="400" /></label>
-          <button type="button" class="btn" style="align-self: end" @click="tap">{{ t('metro.tap') }}</button>
+        <div class="tempo-row">
+          <label class="field"><span>{{ t('songs.duration') }}</span><input v-model="form.duration" type="text" inputmode="numeric" placeholder="3:45" /></label>
+          <label class="field"><span>{{ t('songs.bpm') }}</span><input v-model.number="form.bpm" type="number" min="0" max="400" /></label>
+          <button type="button" class="btn" @click="tap">{{ t('metro.tap') }}</button>
         </div>
         <label class="field"><span>{{ t('songs.stageLabel') }}</span>
           <select v-model.number="form.stage"><option v-for="n in 6" :key="n" :value="n - 1">{{ n - 1 }} · {{ t('songs.stage.' + (n - 1)) }}</option></select>
         </label>
         <label class="field"><span>{{ t('songs.notes') }}</span><textarea v-model="form.notes" maxlength="4000" /></label>
         <p v-if="error" class="err" role="alert">{{ error }}</p>
-        <div class="row between">
-          <button class="btn primary" :disabled="saving">{{ t('common.save') }}</button>
-          <button type="button" class="btn bad" @click="remove(s.id)">{{ t('common.delete') }}</button>
-        </div>
+        <div class="row"><button class="btn primary" :disabled="saving">{{ t('common.save') }}</button><button type="button" class="btn" @click="editing = null">{{ t('common.cancel') }}</button></div>
       </form>
-    </section>
-  </div>
 
-  <details style="margin-top: 1rem">
-    <summary>{{ t('songs.method') }}</summary>
-    <ol class="tight"><li v-for="(m, i) in pack.songMethod" :key="i">{{ loc(m, lang) }}</li></ol>
-  </details>
-  <details>
-    <summary>{{ t('songs.hardSpots') }}</summary>
-    <div v-for="(h, i) in pack.hardSpots" :key="i" style="margin-bottom: 0.8rem">
-      <strong>{{ loc(h.type, lang) }}</strong>
-      <p class="small muted" style="margin: 0">{{ t('songs.notice') }}: {{ loc(h.notice, lang) }}</p>
-      <p class="small" style="margin: 0">{{ loc(h.exercise, lang) }}</p>
+      <section v-if="!songs.length && editing !== 'new'" class="empty">
+        <p>{{ t('songs.empty') }}</p>
+        <button class="btn primary" @click="openNew">{{ t('songs.addFirst') }}</button>
+      </section>
+
+      <div v-if="songs.length" class="group">
+        <section v-for="(s, i) in songs" :key="s.id">
+          <button type="button" class="row-btn" :aria-expanded="editing === s.id" @click="openEdit(s.id)">
+            <span class="two-line">
+              <span><strong>{{ i + 1 }}. {{ s.title }}</strong><em v-if="s.artist" class="muted artist"> · {{ s.artist }}</em></span>
+              <span class="muted small num">{{ s.seconds ? formatDuration(s.seconds) : '–' }}<template v-if="s.bpm"> · {{ s.bpm }} BPM</template></span>
+            </span>
+            <span class="pill stage" :class="{ good: s.stage >= 4 }">{{ t('songs.stage.' + s.stage) }}</span>
+          </button>
+          <form v-if="editing === s.id" class="stack edit" @submit.prevent="save">
+            <label class="field"><span>{{ t('songs.name') }}</span><input v-model="form.title" type="text" maxlength="120" required /></label>
+            <label class="field"><span>{{ t('songs.artist') }}</span><input v-model="form.artist" type="text" maxlength="120" /></label>
+            <div class="tempo-row">
+              <label class="field"><span>{{ t('songs.duration') }}</span><input v-model="form.duration" type="text" inputmode="numeric" placeholder="3:45" /></label>
+              <label class="field"><span>{{ t('songs.bpm') }}</span><input v-model.number="form.bpm" type="number" min="0" max="400" /></label>
+              <button type="button" class="btn" @click="tap">{{ t('metro.tap') }}</button>
+            </div>
+            <label class="field"><span>{{ t('songs.stageLabel') }}</span>
+              <select v-model.number="form.stage"><option v-for="n in 6" :key="n" :value="n - 1">{{ n - 1 }} · {{ t('songs.stage.' + (n - 1)) }}</option></select>
+            </label>
+            <label class="field"><span>{{ t('songs.notes') }}</span><textarea v-model="form.notes" maxlength="4000" /></label>
+            <p v-if="error" class="err" role="alert">{{ error }}</p>
+            <div class="row between">
+              <button class="btn primary" :disabled="saving">{{ t('common.save') }}</button>
+              <button type="button" class="btn bad" @click="remove(s.id)">{{ t('common.delete') }}</button>
+            </div>
+          </form>
+        </section>
+      </div>
+
+      <div class="group">
+        <details>
+          <summary>{{ t('songs.method') }}</summary>
+          <ol class="tight"><li v-for="(m, i) in pack.songMethod" :key="i">{{ loc(m, lang) }}</li></ol>
+        </details>
+        <details>
+          <summary>{{ t('songs.hardSpots') }}</summary>
+          <div>
+            <div v-for="(h, i) in pack.hardSpots" :key="i" class="spot">
+              <h2 class="spot-title">{{ loc(h.type, lang) }}</h2>
+              <p class="small muted">{{ t('songs.notice') }}: {{ loc(h.notice, lang) }}</p>
+              <p class="small">{{ loc(h.exercise, lang) }}</p>
+            </div>
+          </div>
+        </details>
+      </div>
     </div>
-  </details>
+  </div>
 </template>
+
+<style scoped>
+.artist { font-style: normal; }
+.stage { flex: none; max-width: 40%; }
+.edit { padding: var(--s-2) var(--s-4) var(--s-4); }
+.tempo-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; gap: var(--s-3); align-items: end; }
+.spot + .spot { margin-top: var(--s-4); }
+.spot-title { font-size: var(--t-h3); }
+.spot p { margin-bottom: var(--s-1); }
+</style>
